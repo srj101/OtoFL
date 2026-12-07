@@ -98,4 +98,8 @@ eleven in all. Every other comparison is exploratory and reported without adjust
 
 ## Departures
 
-(none yet)
+* 2026-12-07, before any v2 model was trained: the duplicate groups are computed by the same code
+  (`curate_v2.py`, `finalize_groups_v2.py`) inside every stage-1 run instead of once, because the
+  single curation run was held in the GPU queue. All runs of one seed share one machine, so every
+  paired comparison uses one set of groups; the group files from all runs are saved and compared,
+  and any disagreement is reported.
