@@ -1,0 +1,82 @@
+{
+ "n_candidate": 3000,
+ "n_ours": 2910,
+ "ours_by_source": {
+  "chile": 880,
+  "turkey": 282,
+  "turkey956": 955,
+  "kpj": 793
+ },
+ "linked_total": 2886,
+ "linked_by_hash": 2886,
+ "linked_by_embedding_only": 0,
+ "within_candidate_groups": 539,
+ "within_candidate_images_with_copy": 2834,
+ "per_class": {
+  "Acute Otitis Media": {
+   "n": 600,
+   "linked": 486,
+   "unique_groups": 250,
+   "matched_source": {
+    "turkey": 486
+   },
+   "matched_folder": {
+    "turkey:AOM": 486
+   },
+   "median_hamming": 2.0,
+   "median_cos": 0.9199398756027222
+  },
+  "Cerumen Impaction": {
+   "n": 600,
+   "linked": 600,
+   "unique_groups": 83,
+   "matched_source": {
+    "chile": 600
+   },
+   "matched_folder": {
+    "chile:Earwax plug": 600
+   },
+   "median_hamming": 0.0,
+   "median_cos": 0.960675835609436
+  },
+  "Chronic Otitis Media": {
+   "n": 600,
+   "linked": 600,
+   "unique_groups": 101,
+   "matched_source": {
+    "chile": 600
+   },
+   "matched_folder": {
+    "chile:Chronic otitis media": 600
+   },
+   "median_hamming": 0.0,
+   "median_cos": 0.9600242376327515
+  },
+  "Myringosclerosis": {
+   "n": 600,
+   "linked": 600,
+   "unique_groups": 36,
+   "matched_source": {
+    "chile": 600
+   },
+   "matched_folder": {
+    "chile:Myringosclerosis": 600
+   },
+   "median_hamming": 0.0,
+   "median_cos": 0.9623698592185974
+  },
+  "Normal": {
+   "n": 600,
+   "linked": 600,
+   "unique_groups": 69,
+   "matched_source": {
+    "chile": 600
+   },
+   "matched_folder": {
+    "chile:Normal": 600
+   },
+   "median_hamming": 0.0,
+   "median_cos": 0.9619799852371216
+  }
+ }
+}

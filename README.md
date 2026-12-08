@@ -44,7 +44,7 @@ python curves_v2.py selected_v2.json selected_v2_log.csv PAPER_DIR
 python errors_v2.py work/res selected_v2.json work/cache/cache_index.json work/ana PAPER_DIR
 ```
 
-`run_jobs2.py` runs `WORKDIR/otofl2.py`, so copy the `*.py` files into `work/` first. The released archive also contains the group files, split manifests, the selection log and the predictions of every v2 run, so the analysis can be re-run without training.
+`run_jobs2.py` runs `WORKDIR/otofl2.py`, so copy the `*.py` files into `work/` first. The group files, the exact arguments of every run, the selection log and the analysis outputs are in [`artifacts/`](artifacts/README.md), and the predictions of every v2 run (with each seed's split manifest) are in `predictions/`, so the analysis can be re-run without training.
 
 ## Contents
 
@@ -148,7 +148,7 @@ Robustness and Grad-CAM (`python post.py work work/post`) use seed-0 models save
 
 ## Citation
 
-If you use this code, please cite the paper (see `CITATION.cff`) and the archived software: Joy, M. S. R., & Faruqi, N. (2026). *OtoFL: a federated learning benchmark for otoscopy* (v1.0.0). Zenodo. <https://doi.org/10.5281/zenodo.24165178>. The concept DOI for all versions is [10.5281/zenodo.24165177](https://doi.org/10.5281/zenodo.24165177).
+If you use this code, please cite the paper (see `CITATION.cff`) and the archived software: Joy, M. S. R., & Faruqi, N. (2026). *OtoFL: a federated learning benchmark for otoscopy* (v2.0.0). Zenodo. The concept DOI [10.5281/zenodo.24165177](https://doi.org/10.5281/zenodo.24165177) resolves to the latest version; v1.0.0 is [10.5281/zenodo.24165178](https://doi.org/10.5281/zenodo.24165178).
 
 ## License
 

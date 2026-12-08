@@ -1,0 +1,571 @@
+{
+ "kpj_com_subtype": {
+  "central": {
+   "kpj_site0": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.2749003984063745,
+     "pred": {
+      "Normal": 139,
+      "COM": 69,
+      "AOM": 17,
+      "Earwax": 26
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.2875,
+     "pred": {
+      "Normal": 104,
+      "COM": 69,
+      "Earwax": 50,
+      "AOM": 17
+     }
+    }
+   },
+   "kpj_adabn": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.41832669322709165,
+     "pred": {
+      "Myringosclerosis": 47,
+      "COM": 105,
+      "Normal": 59,
+      "Earwax": 40
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.42083333333333334,
+     "pred": {
+      "Earwax": 75,
+      "COM": 101,
+      "Myringosclerosis": 39,
+      "Normal": 21,
+      "AOM": 4
+     }
+    }
+   },
+   "kpj_ft": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.5976095617529881,
+     "pred": {
+      "COM": 150,
+      "Normal": 89,
+      "AOM": 11,
+      "Myringosclerosis": 1
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.5208333333333334,
+     "pred": {
+      "COM": 125,
+      "AOM": 20,
+      "Normal": 85,
+      "Myringosclerosis": 6,
+      "Earwax": 4
+     }
+    }
+   }
+  },
+  "local": {
+   "kpj_site0": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.5737051792828686,
+     "pred": {
+      "Normal": 96,
+      "COM": 144,
+      "Myringosclerosis": 2,
+      "Earwax": 9
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.4875,
+     "pred": {
+      "Normal": 59,
+      "COM": 117,
+      "Earwax": 57,
+      "Myringosclerosis": 7
+     }
+    }
+   },
+   "kpj_site1": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.07569721115537849,
+     "pred": {
+      "Normal": 150,
+      "Earwax": 57,
+      "COM": 19,
+      "AOM": 21,
+      "Myringosclerosis": 4
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.06666666666666667,
+     "pred": {
+      "Normal": 144,
+      "Earwax": 38,
+      "COM": 16,
+      "AOM": 24,
+      "Myringosclerosis": 18
+     }
+    }
+   },
+   "kpj_adabn": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.02390438247011952,
+     "pred": {
+      "Normal": 121,
+      "COM": 6,
+      "AOM": 58,
+      "Earwax": 66
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.020833333333333332,
+     "pred": {
+      "Normal": 167,
+      "Earwax": 19,
+      "AOM": 49,
+      "COM": 5
+     }
+    }
+   },
+   "kpj_ft": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.30278884462151395,
+     "pred": {
+      "COM": 76,
+      "AOM": 107,
+      "Normal": 68
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.25,
+     "pred": {
+      "Normal": 85,
+      "COM": 60,
+      "AOM": 95
+     }
+    }
+   }
+  },
+  "fedavg": {
+   "kpj_site0": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.199203187250996,
+     "pred": {
+      "Normal": 182,
+      "AOM": 12,
+      "COM": 50,
+      "Earwax": 6,
+      "Myringosclerosis": 1
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.1125,
+     "pred": {
+      "Normal": 129,
+      "AOM": 28,
+      "COM": 27,
+      "Earwax": 54,
+      "Myringosclerosis": 2
+     }
+    }
+   },
+   "kpj_site1": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.199203187250996,
+     "pred": {
+      "Normal": 182,
+      "AOM": 12,
+      "COM": 50,
+      "Earwax": 6,
+      "Myringosclerosis": 1
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.1125,
+     "pred": {
+      "Normal": 129,
+      "AOM": 28,
+      "COM": 27,
+      "Earwax": 54,
+      "Myringosclerosis": 2
+     }
+    }
+   },
+   "kpj_adabn": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.2908366533864542,
+     "pred": {
+      "Myringosclerosis": 40,
+      "Normal": 102,
+      "COM": 73,
+      "Earwax": 30,
+      "AOM": 6
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.17916666666666667,
+     "pred": {
+      "Earwax": 68,
+      "COM": 43,
+      "Myringosclerosis": 45,
+      "Normal": 58,
+      "AOM": 26
+     }
+    }
+   },
+   "kpj_ft": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.5856573705179283,
+     "pred": {
+      "COM": 147,
+      "Normal": 45,
+      "AOM": 59
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.5833333333333334,
+     "pred": {
+      "COM": 140,
+      "AOM": 53,
+      "Normal": 47
+     }
+    }
+   }
+  },
+  "fedbn": {
+   "kpj_site0": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.5418326693227091,
+     "pred": {
+      "COM": 136,
+      "Normal": 100,
+      "Earwax": 13,
+      "AOM": 1,
+      "Myringosclerosis": 1
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.4166666666666667,
+     "pred": {
+      "Normal": 85,
+      "COM": 100,
+      "Earwax": 53,
+      "AOM": 2
+     }
+    }
+   },
+   "kpj_site1": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.3386454183266932,
+     "pred": {
+      "Normal": 85,
+      "AOM": 19,
+      "COM": 85,
+      "Myringosclerosis": 33,
+      "Earwax": 29
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.20416666666666666,
+     "pred": {
+      "Normal": 60,
+      "AOM": 30,
+      "COM": 49,
+      "Myringosclerosis": 23,
+      "Earwax": 78
+     }
+    }
+   },
+   "kpj_adabn": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.30278884462151395,
+     "pred": {
+      "Earwax": 44,
+      "Normal": 93,
+      "AOM": 10,
+      "COM": 76,
+      "Myringosclerosis": 28
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.16666666666666666,
+     "pred": {
+      "Earwax": 75,
+      "Normal": 60,
+      "COM": 40,
+      "AOM": 28,
+      "Myringosclerosis": 37
+     }
+    }
+   },
+   "kpj_ft": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.7211155378486056,
+     "pred": {
+      "COM": 181,
+      "Normal": 49,
+      "AOM": 21
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.7333333333333333,
+     "pred": {
+      "COM": 176,
+      "AOM": 29,
+      "Normal": 35
+     }
+    }
+   }
+  },
+  "fedper": {
+   "kpj_site0": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.7450199203187251,
+     "pred": {
+      "COM": 187,
+      "Normal": 53,
+      "Myringosclerosis": 6,
+      "Earwax": 5
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.625,
+     "pred": {
+      "Earwax": 53,
+      "COM": 150,
+      "Normal": 35,
+      "Myringosclerosis": 2
+     }
+    }
+   },
+   "kpj_site1": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.06772908366533864,
+     "pred": {
+      "Normal": 154,
+      "AOM": 45,
+      "Earwax": 35,
+      "COM": 17
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.025,
+     "pred": {
+      "Normal": 98,
+      "AOM": 66,
+      "Earwax": 70,
+      "COM": 6
+     }
+    }
+   },
+   "kpj_adabn": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.3346613545816733,
+     "pred": {
+      "Earwax": 56,
+      "Normal": 84,
+      "COM": 84,
+      "Myringosclerosis": 27
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.25833333333333336,
+     "pred": {
+      "Normal": 43,
+      "Myringosclerosis": 41,
+      "COM": 62,
+      "Earwax": 94
+     }
+    }
+   },
+   "kpj_ft": {
+    "chronic active otitis media without cholesteatoma": {
+     "n": 251,
+     "recall": 0.6334661354581673,
+     "pred": {
+      "COM": 159,
+      "Normal": 83,
+      "AOM": 9
+     }
+    },
+    "chronic inactive otitis media": {
+     "n": 240,
+     "recall": 0.525,
+     "pred": {
+      "Normal": 89,
+      "COM": 126,
+      "AOM": 25
+     }
+    }
+   }
+  }
+ },
+ "aom_site2": {
+  "central": {
+   "n": 71,
+   "sens": 0.6056338028169014,
+   "pred": {
+    "COM": 2,
+    "AOM": 43,
+    "Normal": 25,
+    "Myringosclerosis": 1
+   },
+   "conf_hit": 0.8287,
+   "conf_miss": 0.7664,
+   "paom_miss_median": 0.1385
+  },
+  "local": {
+   "n": 71,
+   "sens": 0.5774647887323944,
+   "pred": {
+    "AOM": 41,
+    "Normal": 25,
+    "COM": 4,
+    "Earwax": 1
+   },
+   "conf_hit": 0.8591,
+   "conf_miss": 0.8485,
+   "paom_miss_median": 0.0949
+  },
+  "fedavg": {
+   "n": 71,
+   "sens": 0.04225352112676056,
+   "pred": {
+    "COM": 44,
+    "AOM": 3,
+    "Normal": 23,
+    "Earwax": 1
+   },
+   "conf_hit": 0.6198,
+   "conf_miss": 0.70475,
+   "paom_miss_median": 0.1749
+  },
+  "fedbn": {
+   "n": 71,
+   "sens": 0.4507042253521127,
+   "pred": {
+    "AOM": 32,
+    "Normal": 32,
+    "COM": 5,
+    "Earwax": 2
+   },
+   "conf_hit": 0.58965,
+   "conf_miss": 0.8092,
+   "paom_miss_median": 0.134
+  },
+  "fedper": {
+   "n": 71,
+   "sens": 0.5774647887323944,
+   "pred": {
+    "AOM": 41,
+    "Normal": 29,
+    "Earwax": 1
+   },
+   "conf_hit": 0.7056,
+   "conf_miss": 0.64015,
+   "paom_miss_median": 0.257
+  }
+ },
+ "aom_untouched": {
+  "central": {
+   "n": 175,
+   "sens": 0.41714285714285715,
+   "pred": {
+    "Normal": 98,
+    "AOM": 73,
+    "COM": 3,
+    "Earwax": 1
+   },
+   "conf_hit": 0.7727,
+   "conf_miss": 0.7759,
+   "paom_miss_median": 0.139
+  },
+  "local": {
+   "n": 175,
+   "sens": 0.38857142857142857,
+   "pred": {
+    "Normal": 103,
+    "AOM": 68,
+    "Earwax": 4
+   },
+   "conf_hit": 0.786,
+   "conf_miss": 0.879,
+   "paom_miss_median": 0.0413
+  },
+  "fedavg": {
+   "n": 175,
+   "sens": 0.12,
+   "pred": {
+    "COM": 32,
+    "AOM": 21,
+    "Normal": 121,
+    "Earwax": 1
+   },
+   "conf_hit": 0.48,
+   "conf_miss": 0.7636000000000001,
+   "paom_miss_median": 0.11005000000000001
+  },
+  "fedbn": {
+   "n": 175,
+   "sens": 0.2,
+   "pred": {
+    "Normal": 117,
+    "AOM": 35,
+    "Myringosclerosis": 14,
+    "COM": 4,
+    "Earwax": 5
+   },
+   "conf_hit": 0.5276,
+   "conf_miss": 0.6915,
+   "paom_miss_median": 0.1587
+  },
+  "fedper": {
+   "n": 175,
+   "sens": 0.3657142857142857,
+   "pred": {
+    "Normal": 108,
+    "AOM": 64,
+    "Earwax": 3
+   },
+   "conf_hit": 0.6020000000000001,
+   "conf_miss": 0.6836,
+   "paom_miss_median": 0.2118
+  }
+ }
+}
