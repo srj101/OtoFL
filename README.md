@@ -6,7 +6,17 @@ Code for the paper
 
 > Md. Salim Reza Joy, Nusrat Faruqi. **When does federated learning help otoscopy? A retrospective multi-hospital benchmark of federated strategies and differential privacy.** Manuscript under review, 2026.
 
-OtoFL combines two public otoscopy datasets from hospitals in Chile and Turkey (1,142 images, five classes), groups near-duplicate video frames before splitting, and compares federated strategies (FedAvg, FedProx, SCAFFOLD, FedBN, AP-FedBN, SiloBN, FedPer, FedAvg with group normalisation) against local and centralised training, with optional sample-level differential privacy (DP-SGD). Every number, table and figure in the paper is produced by the scripts in this repository.
+OtoFL uses four public otoscopy collections from three hospitals in Chile, Turkey and Malaysia: two development sites (Chile, 880 images; Turkey, 262), an untouched Turkish cohort of 494 images and an unseen hospital (KPJ, 594 images). Near-duplicate video frames are grouped before any split. The benchmark compares federated strategies (FedAvg, FedProx, SCAFFOLD, FedLA, FedBN, AP-FedBN, SiloBN, FedPer, FedRep, Ditto, FedRS, FedAvg with group normalisation or AdaBN) with local and centralised training, and adds example-level differential privacy (DP-SGD). Every number, table and figure in the paper is produced by the scripts in this repository.
+
+## Re-analysis with repeated cross-validation (v3)
+
+After internal review, and before any further run, [`PROTOCOL_v3_addendum.md`](PROTOCOL_v3_addendum.md) (8 December 2026) extended the design to five repeats of grouped five-fold cross-validation (the v2 split of each seed is fold 0), replaced the inference by the corrected repeated cross-validation t-test with Holm adjustment, and added normalisation and label-skew controls, per-client DP noise and a clip-only arm.
+
+| File | Purpose |
+|---|---|
+| `experiments/mk_jobs_s3.py` | Writes the stage-3 job lists (phase A: folds 1–4, control grids, DP, sensitivity; A2: FedRS, DINOv2, cross-site, site identification; B: folds 1–4 of the configurations selected in A). |
+| `select_v3.py` | Validation-only selection for the stage-3 grids. |
+| `analyze_v3.py` | Metrics over 25 splits, corrected t-test, Holm families, minimum detectable effects, calibration and AUROC. |
 
 ## Revised analysis (v2)
 
@@ -152,4 +162,4 @@ If you use this code, please cite the paper (see `CITATION.cff`) and the archive
 
 ## License
 
-MIT (see `LICENSE`). The datasets are distributed by their owners under their own terms.
+The code is released under the MIT licence (see `LICENSE`). Files derived from the KPJ images (split manifests and predictions that list KPJ file names, under `artifacts/` and `predictions/`) are released under CC BY-NC-SA 4.0, matching the source dataset. Files derived from the other three collections, whose releases state no licence, are provided for non-commercial research use. No image is redistributed; the datasets are distributed by their owners under their own terms.
