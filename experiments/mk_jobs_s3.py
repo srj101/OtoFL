@@ -1,5 +1,5 @@
 """Stage-3 job lists (pre-submission review additions; see code/PROTOCOL_v3_addendum.md).
-usage: python mk_jobs_s3.py A|B   -> writes jobs_s3{A,B}_all.txt and per-account splits jobs_s3{A,B}_acc{N}.txt"""
+usage: python mk_jobs_s3.py A|A2|B   -> writes jobs_s3{A,B}_all.txt and per-account splits jobs_s3{A,B}_acc{N}.txt"""
 import json, os, sys
 K = os.path.dirname(os.path.abspath(__file__))
 phase = sys.argv[1]
@@ -7,7 +7,7 @@ SEL = json.load(open(f"{K}/selected_v2.json"))
 SEEDS = range(100, 105)
 SCEN = {"S1": "--clients 2 --extra", "S2": "--clients 10 --alpha 0.3", "S3": "--clients 10 --alpha 0"}
 SHARED = "--clients 2 --classes_keep 0,1,3 --match_prior"
-ACCS = [1, 2, 3, 4, 6, 7]
+ACCS = [5] if phase == "A2" else [1, 2, 3, 4, 6, 7]
 
 
 def cfg_args(c):
@@ -70,6 +70,29 @@ if phase == "A":
             for lr, E in ((lr2, c["E"]), (c["lr"], 5)):
                 for seed in SEEDS:
                     jobs.append((f"v3/edge/{s}/{m}/{cname(lr, E)}_s{seed}", f"--mode fl --model fenet5 --method {m} {sa} --lr {lr} --local_epochs {E} --seed {seed}"))
+elif phase == "A2":
+    # 7. FedRS (restricted softmax for classes a client lacks): same 2x2 grid, fold 0
+    for s, sa in SCEN.items():
+        for lr in (0.01, 0.03):
+            for E in (1, 3):
+                for seed in SEEDS:
+                    jobs.append((f"v3/grid/{s}/fedrs/{cname(lr, E)}_s{seed}", f"--mode fl --model fenet5 --method fedrs {sa} --lr {lr} --local_epochs {E} --seed {seed}"))
+    # 8. frozen foundation encoder (DINOv2 ViT-S/14) with a linear head: local, FedAvg, centralised (two hospitals)
+    for lr in (0.03, 0.1):
+        for E in (1, 3):
+            for seed in SEEDS:
+                for m in ("local", "fedavg"):
+                    jobs.append((f"v3/grid/dino/{m}/{cname(lr, E)}_s{seed}", f"--mode fl --model dino_frozen --method {m} --clients 2 --extra --cross_site --lr {lr} --local_epochs {E} --seed {seed}"))
+                jobs.append((f"v3/grid/dino/central/{cname(lr, E)}_s{seed}", f"--mode central --model dino_frozen --extra --lr {lr} --local_epochs {E} --seed {seed}"))
+    # 9. cross-site scoring: each hospital's model on the other hospital's test images and the untouched cohort
+    for m in ("local", "fedavg", "fedbn", "fedper", "fedper_head", "fedrep", "ditto"):
+        c = SEL[f"fenet5/S1/{m}"]
+        for seed in SEEDS:
+            jobs.append((f"v3/cross/S1/{m}/s{seed}", f"--mode fl --model fenet5 --method {m} --clients 2 --extra --cross_site {cfg_args(c)} --seed {seed}"))
+    # 10. hospital identification from grey-scale and border-masked images
+    for v in ("gray", "mask"):
+        for seed in SEEDS:
+            jobs.append((f"v3/siteid/{v}_s{seed}", f"--mode central --model fenet5 --target site --lr 0.03 --local_epochs 1 --{v} --seed {seed}"))
 else:
     S3 = json.load(open(f"{K}/selected_v3A.json"))  # written by select_v3.py after phase A
     for s, sa in SCEN.items():

@@ -34,3 +34,9 @@ With five seeds, the v2 two-level bootstrap is anti-conservative: its p-values h
 - **Per-class results:** Wilson CIs over unique images; per-class AUROC; Brier score and ECE. All descriptive.
 
 Whatever these analyses show is reported, including results that weaken the v2 conclusions.
+
+## 4. Additions fixed before launch of batch A2 (same day, before any stage-3 result was read)
+- **FedRS** (restricted softmax for classes a client lacks, α = 0.5): S1–S3, same 2×2 grid, fold 0.
+- **Frozen foundation encoder:** DINOv2 ViT-S/14 with a linear head, trained by local, FedAvg and centralised training on the two hospitals. Grid: lr ∈ {0.03, 0.1} × E ∈ {1, 3}, fold 0. Evaluated on the untouched cohort and KPJ as in v2.
+- **Cross-site scoring:** each hospital's S1 model (local, FedAvg, FedBN, FedPer, FedPer-head, FedRep, Ditto) scored on the other hospital's test images and on the untouched cohort. This measures which conditions each site's deployed model can recognise. Descriptive.
+- **Hospital identification** from grey-scale and from border-masked images (5 seeds), to test whether the shortcut controls remove the hospital cue.

@@ -162,7 +162,7 @@ class Counter:
 
 
 def run_epochs(model, X, y, ids, epochs, lr, bs, gen, cnt, prox=None, scaffold=None, mom=0.9, wd=5e-4,
-               prox_mask=None, train_mask=None, logit_adj=None):
+               prox_mask=None, train_mask=None, logit_adj=None, logit_scale=None):
     """Local SGD. prox=(mu, reference params); scaffold=(c_global, c_local);
     prox_mask: False = no proximal pull for that parameter; train_mask: False = parameter frozen;
     logit_adj: per-class offsets added to the logits in the training loss (logit adjustment)."""
@@ -182,6 +182,8 @@ def run_epochs(model, X, y, ids, epochs, lr, bs, gen, cnt, prox=None, scaffold=N
             out = model(xb)
             if logit_adj is not None:
                 out = out + logit_adj
+            if logit_scale is not None:  # FedRS: logits of classes the client has never seen are scaled down
+                out = out * logit_scale
             loss = F.cross_entropy(out, yb)
             opt.zero_grad(set_to_none=True); loss.backward()
             for j, p in enumerate(params):
@@ -341,10 +343,10 @@ def run(args):
     frozen_buf = {k for k, v in gmodel.named_parameters() if not v.requires_grad}
     shared_numel = sum(v.numel() for k, v in gmodel.state_dict().items()
                        if k in shared_keys and v.dtype.is_floating_point and k not in frozen_buf
-                       and not (args.model == "mnv3_frozen" and k.startswith("features.")))
+                       and not (args.model.endswith("_frozen") and k.startswith("features.")))
     n_trainable = int(sum(p.numel() for p in gmodel.parameters() if p.requires_grad))
     n_local = int(sum(v.numel() for k, v in gmodel.state_dict().items() if k in local_keys and v.dtype.is_floating_point
-                      and not (args.model == "mnv3_frozen" and k.startswith("features."))))
+                      and not (args.model.endswith("_frozen") and k.startswith("features."))))
     # client label priors (for logit adjustment and the AP-FedBN skew)
     prior = [np.bincount(y[c], minlength=n_cls) / max(len(c), 1) for c in ctr]
     p_glob = np.bincount(y[np.concatenate(ctr)], minlength=n_cls) / sum(len(c) for c in ctr)
@@ -426,6 +428,15 @@ def run(args):
             k_t = 0 if args.mode == "central" else csite.index(t_site)
             out["untouched_ids"] = U.tolist()
             out["untouched"] = r4(predict(client_model(k_t), X, U))
+            if args.cross_site and args.mode != "central":
+                for k in range(K):
+                    if k != k_t:
+                        out[f"untouched_site{k}"] = r4(predict(client_model(k), X, U))
+        if args.cross_site and args.mode != "central":
+            for k in range(K):
+                o = te[site[te] != csite[k]]
+                out[f"cross_site{k}_ids"] = o.tolist()
+                out[f"cross_site{k}"] = r4(predict(client_model(k), X, o))
         if "kpj" not in sites and (src == "kpj").any():
             kid = np.where((src == "kpj") & np.isin(y, [0, 2, 3]))[0]
             ka, kt = kpj_split(y, grp, kid, args.seed)
@@ -470,6 +481,9 @@ def run(args):
             la = None
             if M == "fedla":
                 la = torch.tensor(args.la_tau * np.log(prior[k] + 1e-4), dtype=torch.float32, device=DEV)
+            ls = None
+            if M == "fedrs":
+                ls = torch.tensor(np.where(prior[k] > 0, 1.0, args.rs_alpha), dtype=torch.float32, device=DEV)
             if use_dp:
                 q = min(1.0, args.bs / len(ctr[k]))
                 dp_epochs(m, X, y, ctr[k], args.local_epochs * int(math.ceil(1 / q)), lr, q, args.dp_clip, sigma[k], gen, cnt)
@@ -483,7 +497,7 @@ def run(args):
                 run_epochs(m, X, y, ctr[k], 1, lr, args.bs, gen, cnt, train_mask=[h and t for h, t in zip(is_head, trainable)])
                 run_epochs(m, X, y, ctr[k], args.local_epochs, lr, args.bs, gen, cnt, train_mask=[(not h) and t for h, t in zip(is_head, trainable)])
             else:
-                run_epochs(m, X, y, ctr[k], args.local_epochs, lr, args.bs, gen, cnt, prox=prox, logit_adj=la)
+                run_epochs(m, X, y, ctr[k], args.local_epochs, lr, args.bs, gen, cnt, prox=prox, logit_adj=la, logit_scale=ls)
             if M == "ditto":  # personal model, pulled towards the current global model
                 run_epochs(personal[k], X, y, ctr[k], args.local_epochs, lr, args.bs, gen, cnt, prox=(args.ditto_lam, gparams))
             sd = m.state_dict()
@@ -527,13 +541,13 @@ def main():
     ap.add_argument("--dp_eps", type=float, default=0.0); ap.add_argument("--dp_delta", type=float, default=1e-4)
     ap.add_argument("--dp_clip", type=float, default=1.0)
     ap.add_argument("--dp_sigma", default="max", choices=["max", "own"]); ap.add_argument("--dp_clip_only", action="store_true")
-    ap.add_argument("--fold", type=int, default=0)
+    ap.add_argument("--fold", type=int, default=0); ap.add_argument("--rs_alpha", type=float, default=0.5)
     ap.add_argument("--groups", default="g_0.95"); ap.add_argument("--sites", default="chile,turkey")
     ap.add_argument("--classes_keep", default=""); ap.add_argument("--match_prior", action="store_true")
     ap.add_argument("--target", default="label", choices=["label", "site"])
     ap.add_argument("--gray", action="store_true"); ap.add_argument("--mask", action="store_true")
     ap.add_argument("--val_frac", type=float, default=0.2); ap.add_argument("--ckpt_every", type=int, default=10)
-    ap.add_argument("--extra", action="store_true")
+    ap.add_argument("--extra", action="store_true"); ap.add_argument("--cross_site", action="store_true")
     args = ap.parse_args()
     OPT.gray, OPT.mask = args.gray, args.mask
     t0 = time.time()

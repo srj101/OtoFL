@@ -159,6 +159,28 @@ class FrozenMNV3(nn.Module):
         return self.head(torch.flatten(self.pool(self.features(x)), 1))
 
 
+class FrozenDINO(nn.Module):
+    """DINOv2 ViT-S/14 (self-supervised foundation encoder); frozen, only a linear head is trained.
+    Inputs are resized to 224 px inside the module."""
+    def __init__(self, n_cls):
+        super().__init__()
+        self.features = torch.hub.load("facebookresearch/dinov2", "dinov2_vits14")
+        for p in self.features.parameters():
+            p.requires_grad_(False)
+        self.head = nn.Linear(384, n_cls)
+
+    def train(self, mode=True):
+        super().train(mode)
+        self.features.eval()
+        return self
+
+    def forward(self, x):
+        x = F.interpolate(x, size=(224, 224), mode="bilinear", align_corners=False)
+        with torch.no_grad():
+            f = self.features(x)
+        return self.head(f)
+
+
 def build(name, n_cls):
     import torchvision.models as tv
     if name == "fenet5":
@@ -175,6 +197,8 @@ def build(name, n_cls):
         m = tv.mobilenet_v3_large(weights="IMAGENET1K_V2"); m.classifier[3] = nn.Linear(m.classifier[3].in_features, n_cls)
     elif name == "mnv3_frozen":
         m = FrozenMNV3(n_cls)
+    elif name == "dino_frozen":
+        m = FrozenDINO(n_cls)
     elif name == "convnext_tiny":
         m = tv.convnext_tiny(weights="IMAGENET1K_V1"); m.classifier[2] = nn.Linear(m.classifier[2].in_features, n_cls)
     else:
