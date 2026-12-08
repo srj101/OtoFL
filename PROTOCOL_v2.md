@@ -103,3 +103,9 @@ eleven in all. Every other comparison is exploratory and reported without adjust
   single curation run was held in the GPU queue. All runs of one seed share one machine, so every
   paired comparison uses one set of groups; the group files from all runs are saved and compared,
   and any disagreement is reported.
+* 2026-12-08, found while describing the data, after the stage-1 runs: the Turkish-956 folder of chronic
+  suppurative otitis media is spelled "Chornic" in the Kaggle release, which the loader's name match
+  ("csom" or "chronic") missed. Its 63 images were therefore not read: the untouched cohort contains
+  normal, AOM, earwax and myringosclerosis images but no COM, and those 63 images were not checked for
+  overlap. Training and the development test sets are not affected. Rerunning every two-site model to add
+  them was not feasible, so the untouched-cohort results are reported for the four classes it contains.
