@@ -24,6 +24,7 @@ The revised paper reports only v2 results, produced under the frozen protocol in
 | `shortcut_color.py` | Colour-statistics baseline for diagnosis and hospital identity. |
 | `analyze_v2.py` | Metrics, two-level paired bootstrap, confirmatory family with Holm adjustment, external evaluation, thresholds, resources, DP summaries. |
 | `tables_v2.py`, `curves_v2.py` | Write every table and figure of the revised paper. |
+| `errors_v2.py` | Error analyses from the saved predictions: where missed AOM goes, and COM recall by KPJ sub-label. |
 
 ```bash
 python data_v2.py fetch work                                   # figshare collections; put the Kaggle ones in work/data/turkey956 and work/data/kpj
@@ -39,6 +40,7 @@ python shortcut_color.py work/cache work/res/color
 python analyze_v2.py work/res work/res selected_v2.json work/cache/cache_index.json work/ana
 python tables_v2.py work/ana/ana_v2.json PAPER_DIR
 python curves_v2.py selected_v2.json selected_v2_log.csv PAPER_DIR
+python errors_v2.py work/res selected_v2.json work/cache/cache_index.json work/ana PAPER_DIR
 ```
 
 `run_jobs2.py` runs `WORKDIR/otofl2.py`, so copy the `*.py` files into `work/` first. The released archive also contains the group files, split manifests, the selection log and the predictions of every v2 run, so the analysis can be re-run without training.
