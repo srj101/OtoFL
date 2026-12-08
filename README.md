@@ -25,6 +25,7 @@ The revised paper reports only v2 results, produced under the frozen protocol in
 | `analyze_v2.py` | Metrics, two-level paired bootstrap, confirmatory family with Holm adjustment, external evaluation, thresholds, resources, DP summaries. |
 | `tables_v2.py`, `curves_v2.py` | Write every table and figure of the revised paper. |
 | `errors_v2.py` | Error analyses from the saved predictions: where missed AOM goes, and COM recall by KPJ sub-label. |
+| `overlap_ext.py` | Tests a candidate public collection for copies of the four collections (hash and DINOv2 rule, all flip/rotation orientations). |
 
 ```bash
 python data_v2.py fetch work                                   # figshare collections; put the Kaggle ones in work/data/turkey956 and work/data/kpj
