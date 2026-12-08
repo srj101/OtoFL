@@ -91,13 +91,15 @@ def load(args):
     return X, y, site, grp, classes, src, untouched
 
 
-def split(y, site, grp, seed, test_frac=0.2):
-    """Group-aware, stratified train/test split done separately per site (development data only)."""
+def split(y, site, grp, seed, test_frac=0.2, fold=0):
+    """Group-aware, stratified train/test split done separately per site (development data only).
+    fold f takes the f-th of the 1/test_frac folds, so folds 0-4 of one seed form a complete 5-fold
+    cross-validation (fold 0 is the split used in the original five-seed runs)."""
     tr, te = [], []
     for s in sorted(set(site[site >= 0].tolist())):
         ids = np.where(site == s)[0]
         sgkf = StratifiedGroupKFold(n_splits=int(round(1 / test_frac)), shuffle=True, random_state=seed)
-        a, b = next(iter(sgkf.split(ids, y[ids], grp[ids])))
+        a, b = list(sgkf.split(ids, y[ids], grp[ids]))[fold]
         tr += list(ids[a]); te += list(ids[b])
     tr, te = np.array(tr), np.array(te)
     assert not (set(grp[tr]) & set(grp[te])), "group leakage"
@@ -297,7 +299,7 @@ def kpj_split(y, grp, ids, seed):
 def run(args):
     X, y, site, grp, classes, src, untouched = load(args)
     n_cls = len(classes)
-    tr, te = split(y, site, grp, args.seed)
+    tr, te = split(y, site, grp, args.seed, fold=args.fold)
     nsite = len(set(site[site >= 0].tolist()))
     torch.manual_seed(args.seed)
     gen = torch.Generator(device=DEV).manual_seed(args.seed)
@@ -331,6 +333,8 @@ def run(args):
         local_keys |= norm_keys
     if M in ("fedper", "fedper_head", "fedrep"):
         local_keys |= hk
+    if M == "silobn":  # SiloBN: BN running statistics stay local, BN affine parameters are averaged
+        local_keys |= {k for k in norm_keys if k.endswith(("running_mean", "running_var", "num_batches_tracked"))}
     if args.mode == "central" or M == "local":
         local_keys = set(gmodel.state_dict())  # nothing shared
     shared_keys = [k for k in gmodel.state_dict() if k not in local_keys]
@@ -361,12 +365,19 @@ def run(args):
     wd = 0.0 if M == "scaffold" else 5e-4
     # differential privacy
     sigma, eps_spent = None, None
-    if args.dp_eps > 0:
+    use_dp = args.dp_eps > 0 or args.dp_clip_only
+    if args.dp_clip_only:  # per-example clipping with no noise (control: isolates the effect of clipping)
+        sigma = [0.0] * K
+        print("DP clip only (sigma 0)", flush=True)
+    elif args.dp_eps > 0:
         qs = [min(1.0, args.bs / len(c)) for c in ctr]
         steps_k = [args.rounds * args.local_epochs * int(math.ceil(1 / q)) for q in qs]
         sig = [dp_calibrate(args.dp_eps, args.dp_delta, q, s) for q, s in zip(qs, steps_k)]
         # federated: one sigma that keeps every client within budget; local: each client calibrated alone
-        sigma = [max(sig)] * K if (M != "local" and args.mode != "central") else sig
+        # federated: one sigma that keeps every client within budget (--dp_sigma max, default) or each
+        # client's own calibrated sigma (--dp_sigma own); local: each client calibrated alone
+        common = M != "local" and args.mode != "central" and args.dp_sigma == "max"
+        sigma = [max(sig)] * K if common else sig
         eps_spent = [dp_spent(sigma[k], qs[k], steps_k[k], args.dp_delta) for k in range(K)]
         print("DP sigma", sigma, "eps", eps_spent, flush=True)
     bytes_up = bytes_down = 0
@@ -377,6 +388,8 @@ def run(args):
             return personal[k]
         if args.mode == "central":
             return gmodel
+        if M == "fedavg_adabn":  # global FedAvg model with BN statistics re-estimated on client k's training images
+            return adabn(with_state(gmodel, client_local[k]), X, ctr[k])
         return with_state(gmodel, client_local[k])
 
     def checkpoint(r):
@@ -439,7 +452,7 @@ def run(args):
                 m = gmodel if args.mode == "central" else None
                 if m is None:
                     m = with_state(gmodel, client_local[k])
-                if args.dp_eps > 0:
+                if use_dp:
                     q = min(1.0, args.bs / len(ctr[k]))
                     dp_epochs(m, X, y, ctr[k], args.local_epochs * int(math.ceil(1 / q)), lr, q, args.dp_clip, sigma[k], gen, cnt)
                 else:
@@ -457,7 +470,7 @@ def run(args):
             la = None
             if M == "fedla":
                 la = torch.tensor(args.la_tau * np.log(prior[k] + 1e-4), dtype=torch.float32, device=DEV)
-            if args.dp_eps > 0:
+            if use_dp:
                 q = min(1.0, args.bs / len(ctr[k]))
                 dp_epochs(m, X, y, ctr[k], args.local_epochs * int(math.ceil(1 / q)), lr, q, args.dp_clip, sigma[k], gen, cnt)
             elif scaf:
@@ -513,6 +526,8 @@ def main():
     ap.add_argument("--ditto_lam", type=float, default=0.1); ap.add_argument("--la_tau", type=float, default=1.0)
     ap.add_argument("--dp_eps", type=float, default=0.0); ap.add_argument("--dp_delta", type=float, default=1e-4)
     ap.add_argument("--dp_clip", type=float, default=1.0)
+    ap.add_argument("--dp_sigma", default="max", choices=["max", "own"]); ap.add_argument("--dp_clip_only", action="store_true")
+    ap.add_argument("--fold", type=int, default=0)
     ap.add_argument("--groups", default="g_0.95"); ap.add_argument("--sites", default="chile,turkey")
     ap.add_argument("--classes_keep", default=""); ap.add_argument("--match_prior", action="store_true")
     ap.add_argument("--target", default="label", choices=["label", "site"])

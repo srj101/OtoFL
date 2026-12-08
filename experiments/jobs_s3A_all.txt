@@ -1,0 +1,795 @@
+v3/cv/S1/local/s100_f1|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 100 --fold 1
+v3/cv/S1/local/s100_f2|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 100 --fold 2
+v3/cv/S1/local/s100_f3|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 100 --fold 3
+v3/cv/S1/local/s100_f4|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 100 --fold 4
+v3/cv/S1/local/s101_f1|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 101 --fold 1
+v3/cv/S1/local/s101_f2|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 101 --fold 2
+v3/cv/S1/local/s101_f3|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 101 --fold 3
+v3/cv/S1/local/s101_f4|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 101 --fold 4
+v3/cv/S1/local/s102_f1|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 102 --fold 1
+v3/cv/S1/local/s102_f2|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 102 --fold 2
+v3/cv/S1/local/s102_f3|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 102 --fold 3
+v3/cv/S1/local/s102_f4|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 102 --fold 4
+v3/cv/S1/local/s103_f1|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 103 --fold 1
+v3/cv/S1/local/s103_f2|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 103 --fold 2
+v3/cv/S1/local/s103_f3|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 103 --fold 3
+v3/cv/S1/local/s103_f4|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 103 --fold 4
+v3/cv/S1/local/s104_f1|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 104 --fold 1
+v3/cv/S1/local/s104_f2|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 104 --fold 2
+v3/cv/S1/local/s104_f3|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 104 --fold 3
+v3/cv/S1/local/s104_f4|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 104 --fold 4
+v3/cv/S1/fedavg/s100_f1|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 1
+v3/cv/S1/fedavg/s100_f2|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 2
+v3/cv/S1/fedavg/s100_f3|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 3
+v3/cv/S1/fedavg/s100_f4|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 4
+v3/cv/S1/fedavg/s101_f1|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 1
+v3/cv/S1/fedavg/s101_f2|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 2
+v3/cv/S1/fedavg/s101_f3|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 3
+v3/cv/S1/fedavg/s101_f4|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 4
+v3/cv/S1/fedavg/s102_f1|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 1
+v3/cv/S1/fedavg/s102_f2|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 2
+v3/cv/S1/fedavg/s102_f3|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 3
+v3/cv/S1/fedavg/s102_f4|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 4
+v3/cv/S1/fedavg/s103_f1|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 1
+v3/cv/S1/fedavg/s103_f2|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 2
+v3/cv/S1/fedavg/s103_f3|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 3
+v3/cv/S1/fedavg/s103_f4|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 4
+v3/cv/S1/fedavg/s104_f1|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 1
+v3/cv/S1/fedavg/s104_f2|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 2
+v3/cv/S1/fedavg/s104_f3|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 3
+v3/cv/S1/fedavg/s104_f4|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 4
+v3/cv/S1/fedbn/s100_f1|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 1
+v3/cv/S1/fedbn/s100_f2|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 2
+v3/cv/S1/fedbn/s100_f3|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 3
+v3/cv/S1/fedbn/s100_f4|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 4
+v3/cv/S1/fedbn/s101_f1|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 1
+v3/cv/S1/fedbn/s101_f2|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 2
+v3/cv/S1/fedbn/s101_f3|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 3
+v3/cv/S1/fedbn/s101_f4|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 4
+v3/cv/S1/fedbn/s102_f1|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 1
+v3/cv/S1/fedbn/s102_f2|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 2
+v3/cv/S1/fedbn/s102_f3|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 3
+v3/cv/S1/fedbn/s102_f4|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 4
+v3/cv/S1/fedbn/s103_f1|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 1
+v3/cv/S1/fedbn/s103_f2|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 2
+v3/cv/S1/fedbn/s103_f3|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 3
+v3/cv/S1/fedbn/s103_f4|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 4
+v3/cv/S1/fedbn/s104_f1|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 1
+v3/cv/S1/fedbn/s104_f2|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 2
+v3/cv/S1/fedbn/s104_f3|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 3
+v3/cv/S1/fedbn/s104_f4|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 4
+v3/cv/S1/fedper/s100_f1|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 1
+v3/cv/S1/fedper/s100_f2|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 2
+v3/cv/S1/fedper/s100_f3|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 3
+v3/cv/S1/fedper/s100_f4|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 4
+v3/cv/S1/fedper/s101_f1|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 1
+v3/cv/S1/fedper/s101_f2|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 2
+v3/cv/S1/fedper/s101_f3|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 3
+v3/cv/S1/fedper/s101_f4|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 4
+v3/cv/S1/fedper/s102_f1|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 1
+v3/cv/S1/fedper/s102_f2|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 2
+v3/cv/S1/fedper/s102_f3|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 3
+v3/cv/S1/fedper/s102_f4|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 4
+v3/cv/S1/fedper/s103_f1|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 1
+v3/cv/S1/fedper/s103_f2|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 2
+v3/cv/S1/fedper/s103_f3|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 3
+v3/cv/S1/fedper/s103_f4|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 4
+v3/cv/S1/fedper/s104_f1|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 1
+v3/cv/S1/fedper/s104_f2|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 2
+v3/cv/S1/fedper/s104_f3|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 3
+v3/cv/S1/fedper/s104_f4|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 4
+v3/cv/S1/fedrep/s100_f1|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 1
+v3/cv/S1/fedrep/s100_f2|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 2
+v3/cv/S1/fedrep/s100_f3|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 3
+v3/cv/S1/fedrep/s100_f4|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 4
+v3/cv/S1/fedrep/s101_f1|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 1
+v3/cv/S1/fedrep/s101_f2|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 2
+v3/cv/S1/fedrep/s101_f3|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 3
+v3/cv/S1/fedrep/s101_f4|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 4
+v3/cv/S1/fedrep/s102_f1|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 1
+v3/cv/S1/fedrep/s102_f2|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 2
+v3/cv/S1/fedrep/s102_f3|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 3
+v3/cv/S1/fedrep/s102_f4|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 4
+v3/cv/S1/fedrep/s103_f1|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 1
+v3/cv/S1/fedrep/s103_f2|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 2
+v3/cv/S1/fedrep/s103_f3|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 3
+v3/cv/S1/fedrep/s103_f4|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 4
+v3/cv/S1/fedrep/s104_f1|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 1
+v3/cv/S1/fedrep/s104_f2|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 2
+v3/cv/S1/fedrep/s104_f3|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 3
+v3/cv/S1/fedrep/s104_f4|--mode fl --model fenet5 --method fedrep --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 4
+v3/cv/S2/local/s100_f1|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 100 --fold 1
+v3/cv/S2/local/s100_f2|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 100 --fold 2
+v3/cv/S2/local/s100_f3|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 100 --fold 3
+v3/cv/S2/local/s100_f4|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 100 --fold 4
+v3/cv/S2/local/s101_f1|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 101 --fold 1
+v3/cv/S2/local/s101_f2|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 101 --fold 2
+v3/cv/S2/local/s101_f3|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 101 --fold 3
+v3/cv/S2/local/s101_f4|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 101 --fold 4
+v3/cv/S2/local/s102_f1|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 102 --fold 1
+v3/cv/S2/local/s102_f2|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 102 --fold 2
+v3/cv/S2/local/s102_f3|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 102 --fold 3
+v3/cv/S2/local/s102_f4|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 102 --fold 4
+v3/cv/S2/local/s103_f1|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 103 --fold 1
+v3/cv/S2/local/s103_f2|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 103 --fold 2
+v3/cv/S2/local/s103_f3|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 103 --fold 3
+v3/cv/S2/local/s103_f4|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 103 --fold 4
+v3/cv/S2/local/s104_f1|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 104 --fold 1
+v3/cv/S2/local/s104_f2|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 104 --fold 2
+v3/cv/S2/local/s104_f3|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 104 --fold 3
+v3/cv/S2/local/s104_f4|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 104 --fold 4
+v3/cv/S2/fedavg/s100_f1|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 100 --fold 1
+v3/cv/S2/fedavg/s100_f2|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 100 --fold 2
+v3/cv/S2/fedavg/s100_f3|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 100 --fold 3
+v3/cv/S2/fedavg/s100_f4|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 100 --fold 4
+v3/cv/S2/fedavg/s101_f1|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 101 --fold 1
+v3/cv/S2/fedavg/s101_f2|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 101 --fold 2
+v3/cv/S2/fedavg/s101_f3|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 101 --fold 3
+v3/cv/S2/fedavg/s101_f4|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 101 --fold 4
+v3/cv/S2/fedavg/s102_f1|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 102 --fold 1
+v3/cv/S2/fedavg/s102_f2|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 102 --fold 2
+v3/cv/S2/fedavg/s102_f3|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 102 --fold 3
+v3/cv/S2/fedavg/s102_f4|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 102 --fold 4
+v3/cv/S2/fedavg/s103_f1|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 103 --fold 1
+v3/cv/S2/fedavg/s103_f2|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 103 --fold 2
+v3/cv/S2/fedavg/s103_f3|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 103 --fold 3
+v3/cv/S2/fedavg/s103_f4|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 103 --fold 4
+v3/cv/S2/fedavg/s104_f1|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 104 --fold 1
+v3/cv/S2/fedavg/s104_f2|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 104 --fold 2
+v3/cv/S2/fedavg/s104_f3|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 104 --fold 3
+v3/cv/S2/fedavg/s104_f4|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 104 --fold 4
+v3/cv/S2/fedbn/s100_f1|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 100 --fold 1
+v3/cv/S2/fedbn/s100_f2|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 100 --fold 2
+v3/cv/S2/fedbn/s100_f3|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 100 --fold 3
+v3/cv/S2/fedbn/s100_f4|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 100 --fold 4
+v3/cv/S2/fedbn/s101_f1|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 101 --fold 1
+v3/cv/S2/fedbn/s101_f2|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 101 --fold 2
+v3/cv/S2/fedbn/s101_f3|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 101 --fold 3
+v3/cv/S2/fedbn/s101_f4|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 101 --fold 4
+v3/cv/S2/fedbn/s102_f1|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 102 --fold 1
+v3/cv/S2/fedbn/s102_f2|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 102 --fold 2
+v3/cv/S2/fedbn/s102_f3|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 102 --fold 3
+v3/cv/S2/fedbn/s102_f4|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 102 --fold 4
+v3/cv/S2/fedbn/s103_f1|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 103 --fold 1
+v3/cv/S2/fedbn/s103_f2|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 103 --fold 2
+v3/cv/S2/fedbn/s103_f3|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 103 --fold 3
+v3/cv/S2/fedbn/s103_f4|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 103 --fold 4
+v3/cv/S2/fedbn/s104_f1|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 104 --fold 1
+v3/cv/S2/fedbn/s104_f2|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 104 --fold 2
+v3/cv/S2/fedbn/s104_f3|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 104 --fold 3
+v3/cv/S2/fedbn/s104_f4|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 104 --fold 4
+v3/cv/S2/fedper/s100_f1|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 100 --fold 1
+v3/cv/S2/fedper/s100_f2|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 100 --fold 2
+v3/cv/S2/fedper/s100_f3|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 100 --fold 3
+v3/cv/S2/fedper/s100_f4|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 100 --fold 4
+v3/cv/S2/fedper/s101_f1|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 101 --fold 1
+v3/cv/S2/fedper/s101_f2|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 101 --fold 2
+v3/cv/S2/fedper/s101_f3|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 101 --fold 3
+v3/cv/S2/fedper/s101_f4|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 101 --fold 4
+v3/cv/S2/fedper/s102_f1|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 102 --fold 1
+v3/cv/S2/fedper/s102_f2|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 102 --fold 2
+v3/cv/S2/fedper/s102_f3|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 102 --fold 3
+v3/cv/S2/fedper/s102_f4|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 102 --fold 4
+v3/cv/S2/fedper/s103_f1|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 103 --fold 1
+v3/cv/S2/fedper/s103_f2|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 103 --fold 2
+v3/cv/S2/fedper/s103_f3|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 103 --fold 3
+v3/cv/S2/fedper/s103_f4|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 103 --fold 4
+v3/cv/S2/fedper/s104_f1|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 104 --fold 1
+v3/cv/S2/fedper/s104_f2|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 104 --fold 2
+v3/cv/S2/fedper/s104_f3|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 104 --fold 3
+v3/cv/S2/fedper/s104_f4|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 104 --fold 4
+v3/cv/S3/local/s100_f1|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 100 --fold 1
+v3/cv/S3/local/s100_f2|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 100 --fold 2
+v3/cv/S3/local/s100_f3|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 100 --fold 3
+v3/cv/S3/local/s100_f4|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 100 --fold 4
+v3/cv/S3/local/s101_f1|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 101 --fold 1
+v3/cv/S3/local/s101_f2|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 101 --fold 2
+v3/cv/S3/local/s101_f3|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 101 --fold 3
+v3/cv/S3/local/s101_f4|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 101 --fold 4
+v3/cv/S3/local/s102_f1|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 102 --fold 1
+v3/cv/S3/local/s102_f2|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 102 --fold 2
+v3/cv/S3/local/s102_f3|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 102 --fold 3
+v3/cv/S3/local/s102_f4|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 102 --fold 4
+v3/cv/S3/local/s103_f1|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 103 --fold 1
+v3/cv/S3/local/s103_f2|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 103 --fold 2
+v3/cv/S3/local/s103_f3|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 103 --fold 3
+v3/cv/S3/local/s103_f4|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 103 --fold 4
+v3/cv/S3/local/s104_f1|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 104 --fold 1
+v3/cv/S3/local/s104_f2|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 104 --fold 2
+v3/cv/S3/local/s104_f3|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 104 --fold 3
+v3/cv/S3/local/s104_f4|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 104 --fold 4
+v3/cv/S3/fedavg/s100_f1|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 100 --fold 1
+v3/cv/S3/fedavg/s100_f2|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 100 --fold 2
+v3/cv/S3/fedavg/s100_f3|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 100 --fold 3
+v3/cv/S3/fedavg/s100_f4|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 100 --fold 4
+v3/cv/S3/fedavg/s101_f1|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 101 --fold 1
+v3/cv/S3/fedavg/s101_f2|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 101 --fold 2
+v3/cv/S3/fedavg/s101_f3|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 101 --fold 3
+v3/cv/S3/fedavg/s101_f4|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 101 --fold 4
+v3/cv/S3/fedavg/s102_f1|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 102 --fold 1
+v3/cv/S3/fedavg/s102_f2|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 102 --fold 2
+v3/cv/S3/fedavg/s102_f3|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 102 --fold 3
+v3/cv/S3/fedavg/s102_f4|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 102 --fold 4
+v3/cv/S3/fedavg/s103_f1|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 103 --fold 1
+v3/cv/S3/fedavg/s103_f2|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 103 --fold 2
+v3/cv/S3/fedavg/s103_f3|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 103 --fold 3
+v3/cv/S3/fedavg/s103_f4|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 103 --fold 4
+v3/cv/S3/fedavg/s104_f1|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 104 --fold 1
+v3/cv/S3/fedavg/s104_f2|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 104 --fold 2
+v3/cv/S3/fedavg/s104_f3|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 104 --fold 3
+v3/cv/S3/fedavg/s104_f4|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 104 --fold 4
+v3/cv/S3/fedbn/s100_f1|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 100 --fold 1
+v3/cv/S3/fedbn/s100_f2|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 100 --fold 2
+v3/cv/S3/fedbn/s100_f3|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 100 --fold 3
+v3/cv/S3/fedbn/s100_f4|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 100 --fold 4
+v3/cv/S3/fedbn/s101_f1|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 101 --fold 1
+v3/cv/S3/fedbn/s101_f2|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 101 --fold 2
+v3/cv/S3/fedbn/s101_f3|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 101 --fold 3
+v3/cv/S3/fedbn/s101_f4|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 101 --fold 4
+v3/cv/S3/fedbn/s102_f1|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 102 --fold 1
+v3/cv/S3/fedbn/s102_f2|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 102 --fold 2
+v3/cv/S3/fedbn/s102_f3|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 102 --fold 3
+v3/cv/S3/fedbn/s102_f4|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 102 --fold 4
+v3/cv/S3/fedbn/s103_f1|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 103 --fold 1
+v3/cv/S3/fedbn/s103_f2|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 103 --fold 2
+v3/cv/S3/fedbn/s103_f3|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 103 --fold 3
+v3/cv/S3/fedbn/s103_f4|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 103 --fold 4
+v3/cv/S3/fedbn/s104_f1|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 104 --fold 1
+v3/cv/S3/fedbn/s104_f2|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 104 --fold 2
+v3/cv/S3/fedbn/s104_f3|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 104 --fold 3
+v3/cv/S3/fedbn/s104_f4|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 104 --fold 4
+v3/cv/S3/fedper/s100_f1|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 100 --fold 1
+v3/cv/S3/fedper/s100_f2|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 100 --fold 2
+v3/cv/S3/fedper/s100_f3|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 100 --fold 3
+v3/cv/S3/fedper/s100_f4|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 100 --fold 4
+v3/cv/S3/fedper/s101_f1|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 101 --fold 1
+v3/cv/S3/fedper/s101_f2|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 101 --fold 2
+v3/cv/S3/fedper/s101_f3|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 101 --fold 3
+v3/cv/S3/fedper/s101_f4|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 101 --fold 4
+v3/cv/S3/fedper/s102_f1|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 102 --fold 1
+v3/cv/S3/fedper/s102_f2|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 102 --fold 2
+v3/cv/S3/fedper/s102_f3|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 102 --fold 3
+v3/cv/S3/fedper/s102_f4|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 102 --fold 4
+v3/cv/S3/fedper/s103_f1|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 103 --fold 1
+v3/cv/S3/fedper/s103_f2|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 103 --fold 2
+v3/cv/S3/fedper/s103_f3|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 103 --fold 3
+v3/cv/S3/fedper/s103_f4|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 103 --fold 4
+v3/cv/S3/fedper/s104_f1|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 104 --fold 1
+v3/cv/S3/fedper/s104_f2|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 104 --fold 2
+v3/cv/S3/fedper/s104_f3|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 104 --fold 3
+v3/cv/S3/fedper/s104_f4|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 104 --fold 4
+v3/cv/S3/fedrep/s100_f1|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 100 --fold 1
+v3/cv/S3/fedrep/s100_f2|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 100 --fold 2
+v3/cv/S3/fedrep/s100_f3|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 100 --fold 3
+v3/cv/S3/fedrep/s100_f4|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 100 --fold 4
+v3/cv/S3/fedrep/s101_f1|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 101 --fold 1
+v3/cv/S3/fedrep/s101_f2|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 101 --fold 2
+v3/cv/S3/fedrep/s101_f3|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 101 --fold 3
+v3/cv/S3/fedrep/s101_f4|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 101 --fold 4
+v3/cv/S3/fedrep/s102_f1|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 102 --fold 1
+v3/cv/S3/fedrep/s102_f2|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 102 --fold 2
+v3/cv/S3/fedrep/s102_f3|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 102 --fold 3
+v3/cv/S3/fedrep/s102_f4|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 102 --fold 4
+v3/cv/S3/fedrep/s103_f1|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 103 --fold 1
+v3/cv/S3/fedrep/s103_f2|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 103 --fold 2
+v3/cv/S3/fedrep/s103_f3|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 103 --fold 3
+v3/cv/S3/fedrep/s103_f4|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 103 --fold 4
+v3/cv/S3/fedrep/s104_f1|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 104 --fold 1
+v3/cv/S3/fedrep/s104_f2|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 104 --fold 2
+v3/cv/S3/fedrep/s104_f3|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 104 --fold 3
+v3/cv/S3/fedrep/s104_f4|--mode fl --model fenet5 --method fedrep --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 104 --fold 4
+v3/cv/S1/fedavg_adabn/s100_f0|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 0
+v3/cv/S1/fedavg_adabn/s100_f1|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 1
+v3/cv/S1/fedavg_adabn/s100_f2|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 2
+v3/cv/S1/fedavg_adabn/s100_f3|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 3
+v3/cv/S1/fedavg_adabn/s100_f4|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100 --fold 4
+v3/cv/S1/fedavg_adabn/s101_f0|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 0
+v3/cv/S1/fedavg_adabn/s101_f1|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 1
+v3/cv/S1/fedavg_adabn/s101_f2|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 2
+v3/cv/S1/fedavg_adabn/s101_f3|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 3
+v3/cv/S1/fedavg_adabn/s101_f4|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101 --fold 4
+v3/cv/S1/fedavg_adabn/s102_f0|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 0
+v3/cv/S1/fedavg_adabn/s102_f1|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 1
+v3/cv/S1/fedavg_adabn/s102_f2|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 2
+v3/cv/S1/fedavg_adabn/s102_f3|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 3
+v3/cv/S1/fedavg_adabn/s102_f4|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102 --fold 4
+v3/cv/S1/fedavg_adabn/s103_f0|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 0
+v3/cv/S1/fedavg_adabn/s103_f1|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 1
+v3/cv/S1/fedavg_adabn/s103_f2|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 2
+v3/cv/S1/fedavg_adabn/s103_f3|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 3
+v3/cv/S1/fedavg_adabn/s103_f4|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103 --fold 4
+v3/cv/S1/fedavg_adabn/s104_f0|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 0
+v3/cv/S1/fedavg_adabn/s104_f1|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 1
+v3/cv/S1/fedavg_adabn/s104_f2|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 2
+v3/cv/S1/fedavg_adabn/s104_f3|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 3
+v3/cv/S1/fedavg_adabn/s104_f4|--mode fl --model fenet5 --method fedavg_adabn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104 --fold 4
+v3/grid/S1/silobn/lr0.01_E1_s100|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.01 --local_epochs 1 --seed 100
+v3/grid/S1/fedavg_gn/lr0.01_E1_s100|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 1 --seed 100
+v3/grid/S1/silobn/lr0.01_E1_s101|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.01 --local_epochs 1 --seed 101
+v3/grid/S1/fedavg_gn/lr0.01_E1_s101|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 1 --seed 101
+v3/grid/S1/silobn/lr0.01_E1_s102|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.01 --local_epochs 1 --seed 102
+v3/grid/S1/fedavg_gn/lr0.01_E1_s102|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 1 --seed 102
+v3/grid/S1/silobn/lr0.01_E1_s103|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.01 --local_epochs 1 --seed 103
+v3/grid/S1/fedavg_gn/lr0.01_E1_s103|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 1 --seed 103
+v3/grid/S1/silobn/lr0.01_E1_s104|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.01 --local_epochs 1 --seed 104
+v3/grid/S1/fedavg_gn/lr0.01_E1_s104|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 1 --seed 104
+v3/grid/S1/silobn/lr0.01_E3_s100|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100
+v3/grid/S1/fedavg_gn/lr0.01_E3_s100|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 100
+v3/grid/S1/silobn/lr0.01_E3_s101|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101
+v3/grid/S1/fedavg_gn/lr0.01_E3_s101|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 101
+v3/grid/S1/silobn/lr0.01_E3_s102|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102
+v3/grid/S1/fedavg_gn/lr0.01_E3_s102|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 102
+v3/grid/S1/silobn/lr0.01_E3_s103|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103
+v3/grid/S1/fedavg_gn/lr0.01_E3_s103|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 103
+v3/grid/S1/silobn/lr0.01_E3_s104|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104
+v3/grid/S1/fedavg_gn/lr0.01_E3_s104|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --seed 104
+v3/grid/S1/silobn/lr0.03_E1_s100|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.03 --local_epochs 1 --seed 100
+v3/grid/S1/fedavg_gn/lr0.03_E1_s100|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.03 --local_epochs 1 --seed 100
+v3/grid/S1/silobn/lr0.03_E1_s101|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.03 --local_epochs 1 --seed 101
+v3/grid/S1/fedavg_gn/lr0.03_E1_s101|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.03 --local_epochs 1 --seed 101
+v3/grid/S1/silobn/lr0.03_E1_s102|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.03 --local_epochs 1 --seed 102
+v3/grid/S1/fedavg_gn/lr0.03_E1_s102|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.03 --local_epochs 1 --seed 102
+v3/grid/S1/silobn/lr0.03_E1_s103|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.03 --local_epochs 1 --seed 103
+v3/grid/S1/fedavg_gn/lr0.03_E1_s103|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.03 --local_epochs 1 --seed 103
+v3/grid/S1/silobn/lr0.03_E1_s104|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.03 --local_epochs 1 --seed 104
+v3/grid/S1/fedavg_gn/lr0.03_E1_s104|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.03 --local_epochs 1 --seed 104
+v3/grid/S1/silobn/lr0.03_E3_s100|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 100
+v3/grid/S1/fedavg_gn/lr0.03_E3_s100|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 100
+v3/grid/S1/silobn/lr0.03_E3_s101|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 101
+v3/grid/S1/fedavg_gn/lr0.03_E3_s101|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 101
+v3/grid/S1/silobn/lr0.03_E3_s102|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 102
+v3/grid/S1/fedavg_gn/lr0.03_E3_s102|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 102
+v3/grid/S1/silobn/lr0.03_E3_s103|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 103
+v3/grid/S1/fedavg_gn/lr0.03_E3_s103|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 103
+v3/grid/S1/silobn/lr0.03_E3_s104|--mode fl --model fenet5 --method silobn --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 104
+v3/grid/S1/fedavg_gn/lr0.03_E3_s104|--mode fl --model fenet5_gn --method fedavg --clients 2 --extra --lr 0.03 --local_epochs 3 --seed 104
+v3/cv/S2/fedavg_adabn/s100_f0|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 100 --fold 0
+v3/cv/S2/fedavg_adabn/s100_f1|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 100 --fold 1
+v3/cv/S2/fedavg_adabn/s100_f2|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 100 --fold 2
+v3/cv/S2/fedavg_adabn/s100_f3|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 100 --fold 3
+v3/cv/S2/fedavg_adabn/s100_f4|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 100 --fold 4
+v3/cv/S2/fedavg_adabn/s101_f0|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 101 --fold 0
+v3/cv/S2/fedavg_adabn/s101_f1|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 101 --fold 1
+v3/cv/S2/fedavg_adabn/s101_f2|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 101 --fold 2
+v3/cv/S2/fedavg_adabn/s101_f3|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 101 --fold 3
+v3/cv/S2/fedavg_adabn/s101_f4|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 101 --fold 4
+v3/cv/S2/fedavg_adabn/s102_f0|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 102 --fold 0
+v3/cv/S2/fedavg_adabn/s102_f1|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 102 --fold 1
+v3/cv/S2/fedavg_adabn/s102_f2|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 102 --fold 2
+v3/cv/S2/fedavg_adabn/s102_f3|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 102 --fold 3
+v3/cv/S2/fedavg_adabn/s102_f4|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 102 --fold 4
+v3/cv/S2/fedavg_adabn/s103_f0|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 103 --fold 0
+v3/cv/S2/fedavg_adabn/s103_f1|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 103 --fold 1
+v3/cv/S2/fedavg_adabn/s103_f2|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 103 --fold 2
+v3/cv/S2/fedavg_adabn/s103_f3|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 103 --fold 3
+v3/cv/S2/fedavg_adabn/s103_f4|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 103 --fold 4
+v3/cv/S2/fedavg_adabn/s104_f0|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 104 --fold 0
+v3/cv/S2/fedavg_adabn/s104_f1|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 104 --fold 1
+v3/cv/S2/fedavg_adabn/s104_f2|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 104 --fold 2
+v3/cv/S2/fedavg_adabn/s104_f3|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 104 --fold 3
+v3/cv/S2/fedavg_adabn/s104_f4|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 104 --fold 4
+v3/grid/S2/silobn/lr0.01_E1_s100|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 1 --seed 100
+v3/grid/S2/fedavg_gn/lr0.01_E1_s100|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 1 --seed 100
+v3/grid/S2/silobn/lr0.01_E1_s101|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 1 --seed 101
+v3/grid/S2/fedavg_gn/lr0.01_E1_s101|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 1 --seed 101
+v3/grid/S2/silobn/lr0.01_E1_s102|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 1 --seed 102
+v3/grid/S2/fedavg_gn/lr0.01_E1_s102|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 1 --seed 102
+v3/grid/S2/silobn/lr0.01_E1_s103|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 1 --seed 103
+v3/grid/S2/fedavg_gn/lr0.01_E1_s103|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 1 --seed 103
+v3/grid/S2/silobn/lr0.01_E1_s104|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 1 --seed 104
+v3/grid/S2/fedavg_gn/lr0.01_E1_s104|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 1 --seed 104
+v3/grid/S2/silobn/lr0.01_E3_s100|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 100
+v3/grid/S2/fedavg_gn/lr0.01_E3_s100|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 100
+v3/grid/S2/silobn/lr0.01_E3_s101|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 101
+v3/grid/S2/fedavg_gn/lr0.01_E3_s101|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 101
+v3/grid/S2/silobn/lr0.01_E3_s102|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 102
+v3/grid/S2/fedavg_gn/lr0.01_E3_s102|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 102
+v3/grid/S2/silobn/lr0.01_E3_s103|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 103
+v3/grid/S2/fedavg_gn/lr0.01_E3_s103|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 103
+v3/grid/S2/silobn/lr0.01_E3_s104|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 104
+v3/grid/S2/fedavg_gn/lr0.01_E3_s104|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 3 --seed 104
+v3/grid/S2/silobn/lr0.03_E1_s100|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 1 --seed 100
+v3/grid/S2/fedavg_gn/lr0.03_E1_s100|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 1 --seed 100
+v3/grid/S2/silobn/lr0.03_E1_s101|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 1 --seed 101
+v3/grid/S2/fedavg_gn/lr0.03_E1_s101|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 1 --seed 101
+v3/grid/S2/silobn/lr0.03_E1_s102|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 1 --seed 102
+v3/grid/S2/fedavg_gn/lr0.03_E1_s102|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 1 --seed 102
+v3/grid/S2/silobn/lr0.03_E1_s103|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 1 --seed 103
+v3/grid/S2/fedavg_gn/lr0.03_E1_s103|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 1 --seed 103
+v3/grid/S2/silobn/lr0.03_E1_s104|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 1 --seed 104
+v3/grid/S2/fedavg_gn/lr0.03_E1_s104|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 1 --seed 104
+v3/grid/S2/silobn/lr0.03_E3_s100|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 100
+v3/grid/S2/fedavg_gn/lr0.03_E3_s100|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 100
+v3/grid/S2/silobn/lr0.03_E3_s101|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 101
+v3/grid/S2/fedavg_gn/lr0.03_E3_s101|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 101
+v3/grid/S2/silobn/lr0.03_E3_s102|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 102
+v3/grid/S2/fedavg_gn/lr0.03_E3_s102|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 102
+v3/grid/S2/silobn/lr0.03_E3_s103|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 103
+v3/grid/S2/fedavg_gn/lr0.03_E3_s103|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 103
+v3/grid/S2/silobn/lr0.03_E3_s104|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 104
+v3/grid/S2/fedavg_gn/lr0.03_E3_s104|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --seed 104
+v3/cv/S3/fedavg_adabn/s100_f0|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 100 --fold 0
+v3/cv/S3/fedavg_adabn/s100_f1|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 100 --fold 1
+v3/cv/S3/fedavg_adabn/s100_f2|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 100 --fold 2
+v3/cv/S3/fedavg_adabn/s100_f3|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 100 --fold 3
+v3/cv/S3/fedavg_adabn/s100_f4|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 100 --fold 4
+v3/cv/S3/fedavg_adabn/s101_f0|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 101 --fold 0
+v3/cv/S3/fedavg_adabn/s101_f1|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 101 --fold 1
+v3/cv/S3/fedavg_adabn/s101_f2|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 101 --fold 2
+v3/cv/S3/fedavg_adabn/s101_f3|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 101 --fold 3
+v3/cv/S3/fedavg_adabn/s101_f4|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 101 --fold 4
+v3/cv/S3/fedavg_adabn/s102_f0|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 102 --fold 0
+v3/cv/S3/fedavg_adabn/s102_f1|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 102 --fold 1
+v3/cv/S3/fedavg_adabn/s102_f2|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 102 --fold 2
+v3/cv/S3/fedavg_adabn/s102_f3|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 102 --fold 3
+v3/cv/S3/fedavg_adabn/s102_f4|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 102 --fold 4
+v3/cv/S3/fedavg_adabn/s103_f0|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 103 --fold 0
+v3/cv/S3/fedavg_adabn/s103_f1|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 103 --fold 1
+v3/cv/S3/fedavg_adabn/s103_f2|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 103 --fold 2
+v3/cv/S3/fedavg_adabn/s103_f3|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 103 --fold 3
+v3/cv/S3/fedavg_adabn/s103_f4|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 103 --fold 4
+v3/cv/S3/fedavg_adabn/s104_f0|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 104 --fold 0
+v3/cv/S3/fedavg_adabn/s104_f1|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 104 --fold 1
+v3/cv/S3/fedavg_adabn/s104_f2|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 104 --fold 2
+v3/cv/S3/fedavg_adabn/s104_f3|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 104 --fold 3
+v3/cv/S3/fedavg_adabn/s104_f4|--mode fl --model fenet5 --method fedavg_adabn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 104 --fold 4
+v3/grid/S3/silobn/lr0.01_E1_s100|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.01 --local_epochs 1 --seed 100
+v3/grid/S3/fedavg_gn/lr0.01_E1_s100|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.01 --local_epochs 1 --seed 100
+v3/grid/S3/silobn/lr0.01_E1_s101|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.01 --local_epochs 1 --seed 101
+v3/grid/S3/fedavg_gn/lr0.01_E1_s101|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.01 --local_epochs 1 --seed 101
+v3/grid/S3/silobn/lr0.01_E1_s102|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.01 --local_epochs 1 --seed 102
+v3/grid/S3/fedavg_gn/lr0.01_E1_s102|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.01 --local_epochs 1 --seed 102
+v3/grid/S3/silobn/lr0.01_E1_s103|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.01 --local_epochs 1 --seed 103
+v3/grid/S3/fedavg_gn/lr0.01_E1_s103|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.01 --local_epochs 1 --seed 103
+v3/grid/S3/silobn/lr0.01_E1_s104|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.01 --local_epochs 1 --seed 104
+v3/grid/S3/fedavg_gn/lr0.01_E1_s104|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.01 --local_epochs 1 --seed 104
+v3/grid/S3/silobn/lr0.01_E3_s100|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 100
+v3/grid/S3/fedavg_gn/lr0.01_E3_s100|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 100
+v3/grid/S3/silobn/lr0.01_E3_s101|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 101
+v3/grid/S3/fedavg_gn/lr0.01_E3_s101|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 101
+v3/grid/S3/silobn/lr0.01_E3_s102|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 102
+v3/grid/S3/fedavg_gn/lr0.01_E3_s102|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 102
+v3/grid/S3/silobn/lr0.01_E3_s103|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 103
+v3/grid/S3/fedavg_gn/lr0.01_E3_s103|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 103
+v3/grid/S3/silobn/lr0.01_E3_s104|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 104
+v3/grid/S3/fedavg_gn/lr0.01_E3_s104|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --seed 104
+v3/grid/S3/silobn/lr0.03_E1_s100|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.03 --local_epochs 1 --seed 100
+v3/grid/S3/fedavg_gn/lr0.03_E1_s100|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 1 --seed 100
+v3/grid/S3/silobn/lr0.03_E1_s101|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.03 --local_epochs 1 --seed 101
+v3/grid/S3/fedavg_gn/lr0.03_E1_s101|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 1 --seed 101
+v3/grid/S3/silobn/lr0.03_E1_s102|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.03 --local_epochs 1 --seed 102
+v3/grid/S3/fedavg_gn/lr0.03_E1_s102|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 1 --seed 102
+v3/grid/S3/silobn/lr0.03_E1_s103|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.03 --local_epochs 1 --seed 103
+v3/grid/S3/fedavg_gn/lr0.03_E1_s103|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 1 --seed 103
+v3/grid/S3/silobn/lr0.03_E1_s104|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.03 --local_epochs 1 --seed 104
+v3/grid/S3/fedavg_gn/lr0.03_E1_s104|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 1 --seed 104
+v3/grid/S3/silobn/lr0.03_E3_s100|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 100
+v3/grid/S3/fedavg_gn/lr0.03_E3_s100|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 100
+v3/grid/S3/silobn/lr0.03_E3_s101|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 101
+v3/grid/S3/fedavg_gn/lr0.03_E3_s101|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 101
+v3/grid/S3/silobn/lr0.03_E3_s102|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 102
+v3/grid/S3/fedavg_gn/lr0.03_E3_s102|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 102
+v3/grid/S3/silobn/lr0.03_E3_s103|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 103
+v3/grid/S3/fedavg_gn/lr0.03_E3_s103|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 103
+v3/grid/S3/silobn/lr0.03_E3_s104|--mode fl --model fenet5 --method silobn --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 104
+v3/grid/S3/fedavg_gn/lr0.03_E3_s104|--mode fl --model fenet5_gn --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --seed 104
+v3/dp/fedavg_own/eps2_lr0.05_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_eps 2 --dp_sigma own --seed 100
+v3/dp/fedavg_own/eps4_lr0.05_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_eps 4 --dp_sigma own --seed 100
+v3/dp/fedavg_own/eps8_lr0.05_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_eps 8 --dp_sigma own --seed 100
+v3/dp/fedavg/clip_lr0.05_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_clip_only --seed 100
+v3/dp/local/clip_lr0.05_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --lr 0.05 --dp_clip_only --seed 100
+v3/dp/fedavg_own/eps2_lr0.05_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_eps 2 --dp_sigma own --seed 101
+v3/dp/fedavg_own/eps4_lr0.05_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_eps 4 --dp_sigma own --seed 101
+v3/dp/fedavg_own/eps8_lr0.05_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_eps 8 --dp_sigma own --seed 101
+v3/dp/fedavg/clip_lr0.05_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_clip_only --seed 101
+v3/dp/local/clip_lr0.05_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --lr 0.05 --dp_clip_only --seed 101
+v3/dp/fedavg_own/eps2_lr0.05_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_eps 2 --dp_sigma own --seed 102
+v3/dp/fedavg_own/eps4_lr0.05_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_eps 4 --dp_sigma own --seed 102
+v3/dp/fedavg_own/eps8_lr0.05_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_eps 8 --dp_sigma own --seed 102
+v3/dp/fedavg/clip_lr0.05_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_clip_only --seed 102
+v3/dp/local/clip_lr0.05_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --lr 0.05 --dp_clip_only --seed 102
+v3/dp/fedavg_own/eps2_lr0.05_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_eps 2 --dp_sigma own --seed 103
+v3/dp/fedavg_own/eps4_lr0.05_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_eps 4 --dp_sigma own --seed 103
+v3/dp/fedavg_own/eps8_lr0.05_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_eps 8 --dp_sigma own --seed 103
+v3/dp/fedavg/clip_lr0.05_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_clip_only --seed 103
+v3/dp/local/clip_lr0.05_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --lr 0.05 --dp_clip_only --seed 103
+v3/dp/fedavg_own/eps2_lr0.05_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_eps 2 --dp_sigma own --seed 104
+v3/dp/fedavg_own/eps4_lr0.05_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_eps 4 --dp_sigma own --seed 104
+v3/dp/fedavg_own/eps8_lr0.05_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_eps 8 --dp_sigma own --seed 104
+v3/dp/fedavg/clip_lr0.05_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.05 --dp_clip_only --seed 104
+v3/dp/local/clip_lr0.05_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --lr 0.05 --dp_clip_only --seed 104
+v3/dp/fedavg_own/eps2_lr0.1_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_eps 2 --dp_sigma own --seed 100
+v3/dp/fedavg_own/eps4_lr0.1_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_eps 4 --dp_sigma own --seed 100
+v3/dp/fedavg_own/eps8_lr0.1_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_eps 8 --dp_sigma own --seed 100
+v3/dp/fedavg/clip_lr0.1_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_clip_only --seed 100
+v3/dp/local/clip_lr0.1_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --lr 0.1 --dp_clip_only --seed 100
+v3/dp/fedavg_own/eps2_lr0.1_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_eps 2 --dp_sigma own --seed 101
+v3/dp/fedavg_own/eps4_lr0.1_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_eps 4 --dp_sigma own --seed 101
+v3/dp/fedavg_own/eps8_lr0.1_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_eps 8 --dp_sigma own --seed 101
+v3/dp/fedavg/clip_lr0.1_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_clip_only --seed 101
+v3/dp/local/clip_lr0.1_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --lr 0.1 --dp_clip_only --seed 101
+v3/dp/fedavg_own/eps2_lr0.1_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_eps 2 --dp_sigma own --seed 102
+v3/dp/fedavg_own/eps4_lr0.1_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_eps 4 --dp_sigma own --seed 102
+v3/dp/fedavg_own/eps8_lr0.1_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_eps 8 --dp_sigma own --seed 102
+v3/dp/fedavg/clip_lr0.1_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_clip_only --seed 102
+v3/dp/local/clip_lr0.1_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --lr 0.1 --dp_clip_only --seed 102
+v3/dp/fedavg_own/eps2_lr0.1_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_eps 2 --dp_sigma own --seed 103
+v3/dp/fedavg_own/eps4_lr0.1_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_eps 4 --dp_sigma own --seed 103
+v3/dp/fedavg_own/eps8_lr0.1_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_eps 8 --dp_sigma own --seed 103
+v3/dp/fedavg/clip_lr0.1_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_clip_only --seed 103
+v3/dp/local/clip_lr0.1_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --lr 0.1 --dp_clip_only --seed 103
+v3/dp/fedavg_own/eps2_lr0.1_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_eps 2 --dp_sigma own --seed 104
+v3/dp/fedavg_own/eps4_lr0.1_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_eps 4 --dp_sigma own --seed 104
+v3/dp/fedavg_own/eps8_lr0.1_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_eps 8 --dp_sigma own --seed 104
+v3/dp/fedavg/clip_lr0.1_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.1 --dp_clip_only --seed 104
+v3/dp/local/clip_lr0.1_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --lr 0.1 --dp_clip_only --seed 104
+v3/dp/fedavg_own/eps2_lr0.2_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_eps 2 --dp_sigma own --seed 100
+v3/dp/fedavg_own/eps4_lr0.2_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_eps 4 --dp_sigma own --seed 100
+v3/dp/fedavg_own/eps8_lr0.2_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_eps 8 --dp_sigma own --seed 100
+v3/dp/fedavg/clip_lr0.2_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_clip_only --seed 100
+v3/dp/local/clip_lr0.2_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --lr 0.2 --dp_clip_only --seed 100
+v3/dp/fedavg_own/eps2_lr0.2_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_eps 2 --dp_sigma own --seed 101
+v3/dp/fedavg_own/eps4_lr0.2_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_eps 4 --dp_sigma own --seed 101
+v3/dp/fedavg_own/eps8_lr0.2_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_eps 8 --dp_sigma own --seed 101
+v3/dp/fedavg/clip_lr0.2_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_clip_only --seed 101
+v3/dp/local/clip_lr0.2_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --lr 0.2 --dp_clip_only --seed 101
+v3/dp/fedavg_own/eps2_lr0.2_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_eps 2 --dp_sigma own --seed 102
+v3/dp/fedavg_own/eps4_lr0.2_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_eps 4 --dp_sigma own --seed 102
+v3/dp/fedavg_own/eps8_lr0.2_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_eps 8 --dp_sigma own --seed 102
+v3/dp/fedavg/clip_lr0.2_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_clip_only --seed 102
+v3/dp/local/clip_lr0.2_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --lr 0.2 --dp_clip_only --seed 102
+v3/dp/fedavg_own/eps2_lr0.2_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_eps 2 --dp_sigma own --seed 103
+v3/dp/fedavg_own/eps4_lr0.2_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_eps 4 --dp_sigma own --seed 103
+v3/dp/fedavg_own/eps8_lr0.2_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_eps 8 --dp_sigma own --seed 103
+v3/dp/fedavg/clip_lr0.2_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_clip_only --seed 103
+v3/dp/local/clip_lr0.2_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --lr 0.2 --dp_clip_only --seed 103
+v3/dp/fedavg_own/eps2_lr0.2_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_eps 2 --dp_sigma own --seed 104
+v3/dp/fedavg_own/eps4_lr0.2_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_eps 4 --dp_sigma own --seed 104
+v3/dp/fedavg_own/eps8_lr0.2_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_eps 8 --dp_sigma own --seed 104
+v3/dp/fedavg/clip_lr0.2_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --lr 0.2 --dp_clip_only --seed 104
+v3/dp/local/clip_lr0.2_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --lr 0.2 --dp_clip_only --seed 104
+v3/grid/shared/local/lr0.01_E1_s100|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 100
+v3/grid/shared/local/lr0.01_E1_s101|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 101
+v3/grid/shared/local/lr0.01_E1_s102|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 102
+v3/grid/shared/local/lr0.01_E1_s103|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 103
+v3/grid/shared/local/lr0.01_E1_s104|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 104
+v3/grid/shared/local/lr0.01_E3_s100|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 100
+v3/grid/shared/local/lr0.01_E3_s101|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 101
+v3/grid/shared/local/lr0.01_E3_s102|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 102
+v3/grid/shared/local/lr0.01_E3_s103|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 103
+v3/grid/shared/local/lr0.01_E3_s104|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 104
+v3/grid/shared/local/lr0.03_E1_s100|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 100
+v3/grid/shared/local/lr0.03_E1_s101|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 101
+v3/grid/shared/local/lr0.03_E1_s102|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 102
+v3/grid/shared/local/lr0.03_E1_s103|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 103
+v3/grid/shared/local/lr0.03_E1_s104|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 104
+v3/grid/shared/local/lr0.03_E3_s100|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 100
+v3/grid/shared/local/lr0.03_E3_s101|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 101
+v3/grid/shared/local/lr0.03_E3_s102|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 102
+v3/grid/shared/local/lr0.03_E3_s103|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 103
+v3/grid/shared/local/lr0.03_E3_s104|--mode fl --model fenet5 --method local --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 104
+v3/grid/shared/fedavg/lr0.01_E1_s100|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 100
+v3/grid/shared/fedavg/lr0.01_E1_s101|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 101
+v3/grid/shared/fedavg/lr0.01_E1_s102|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 102
+v3/grid/shared/fedavg/lr0.01_E1_s103|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 103
+v3/grid/shared/fedavg/lr0.01_E1_s104|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 104
+v3/grid/shared/fedavg/lr0.01_E3_s100|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 100
+v3/grid/shared/fedavg/lr0.01_E3_s101|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 101
+v3/grid/shared/fedavg/lr0.01_E3_s102|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 102
+v3/grid/shared/fedavg/lr0.01_E3_s103|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 103
+v3/grid/shared/fedavg/lr0.01_E3_s104|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 104
+v3/grid/shared/fedavg/lr0.03_E1_s100|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 100
+v3/grid/shared/fedavg/lr0.03_E1_s101|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 101
+v3/grid/shared/fedavg/lr0.03_E1_s102|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 102
+v3/grid/shared/fedavg/lr0.03_E1_s103|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 103
+v3/grid/shared/fedavg/lr0.03_E1_s104|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 104
+v3/grid/shared/fedavg/lr0.03_E3_s100|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 100
+v3/grid/shared/fedavg/lr0.03_E3_s101|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 101
+v3/grid/shared/fedavg/lr0.03_E3_s102|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 102
+v3/grid/shared/fedavg/lr0.03_E3_s103|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 103
+v3/grid/shared/fedavg/lr0.03_E3_s104|--mode fl --model fenet5 --method fedavg --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 104
+v3/grid/shared/fedbn/lr0.01_E1_s100|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 100
+v3/grid/shared/fedbn/lr0.01_E1_s101|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 101
+v3/grid/shared/fedbn/lr0.01_E1_s102|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 102
+v3/grid/shared/fedbn/lr0.01_E1_s103|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 103
+v3/grid/shared/fedbn/lr0.01_E1_s104|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 104
+v3/grid/shared/fedbn/lr0.01_E3_s100|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 100
+v3/grid/shared/fedbn/lr0.01_E3_s101|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 101
+v3/grid/shared/fedbn/lr0.01_E3_s102|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 102
+v3/grid/shared/fedbn/lr0.01_E3_s103|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 103
+v3/grid/shared/fedbn/lr0.01_E3_s104|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 104
+v3/grid/shared/fedbn/lr0.03_E1_s100|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 100
+v3/grid/shared/fedbn/lr0.03_E1_s101|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 101
+v3/grid/shared/fedbn/lr0.03_E1_s102|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 102
+v3/grid/shared/fedbn/lr0.03_E1_s103|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 103
+v3/grid/shared/fedbn/lr0.03_E1_s104|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 104
+v3/grid/shared/fedbn/lr0.03_E3_s100|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 100
+v3/grid/shared/fedbn/lr0.03_E3_s101|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 101
+v3/grid/shared/fedbn/lr0.03_E3_s102|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 102
+v3/grid/shared/fedbn/lr0.03_E3_s103|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 103
+v3/grid/shared/fedbn/lr0.03_E3_s104|--mode fl --model fenet5 --method fedbn --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 104
+v3/grid/shared/fedper/lr0.01_E1_s100|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 100
+v3/grid/shared/fedper/lr0.01_E1_s101|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 101
+v3/grid/shared/fedper/lr0.01_E1_s102|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 102
+v3/grid/shared/fedper/lr0.01_E1_s103|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 103
+v3/grid/shared/fedper/lr0.01_E1_s104|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 1 --seed 104
+v3/grid/shared/fedper/lr0.01_E3_s100|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 100
+v3/grid/shared/fedper/lr0.01_E3_s101|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 101
+v3/grid/shared/fedper/lr0.01_E3_s102|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 102
+v3/grid/shared/fedper/lr0.01_E3_s103|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 103
+v3/grid/shared/fedper/lr0.01_E3_s104|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.01 --local_epochs 3 --seed 104
+v3/grid/shared/fedper/lr0.03_E1_s100|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 100
+v3/grid/shared/fedper/lr0.03_E1_s101|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 101
+v3/grid/shared/fedper/lr0.03_E1_s102|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 102
+v3/grid/shared/fedper/lr0.03_E1_s103|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 103
+v3/grid/shared/fedper/lr0.03_E1_s104|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 1 --seed 104
+v3/grid/shared/fedper/lr0.03_E3_s100|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 100
+v3/grid/shared/fedper/lr0.03_E3_s101|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 101
+v3/grid/shared/fedper/lr0.03_E3_s102|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 102
+v3/grid/shared/fedper/lr0.03_E3_s103|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 103
+v3/grid/shared/fedper/lr0.03_E3_s104|--mode fl --model fenet5 --method fedper --clients 2 --classes_keep 0,1,3 --match_prior --lr 0.03 --local_epochs 3 --seed 104
+v3/long/S1/fedavg/s100|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --rounds 80 --seed 100
+v3/long/S1/fedavg/s101|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --rounds 80 --seed 101
+v3/long/S1/fedavg/s102|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --rounds 80 --seed 102
+v3/long/S1/fedavg/s103|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --rounds 80 --seed 103
+v3/long/S1/fedavg/s104|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 3 --rounds 80 --seed 104
+v3/long/S1/fedbn/s100|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --rounds 80 --seed 100
+v3/long/S1/fedbn/s101|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --rounds 80 --seed 101
+v3/long/S1/fedbn/s102|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --rounds 80 --seed 102
+v3/long/S1/fedbn/s103|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --rounds 80 --seed 103
+v3/long/S1/fedbn/s104|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 3 --rounds 80 --seed 104
+v3/long/S1/fedprox/s100|--mode fl --model fenet5 --method fedprox --clients 2 --extra --lr 0.01 --local_epochs 3 --mu 0.01 --rounds 80 --seed 100
+v3/long/S1/fedprox/s101|--mode fl --model fenet5 --method fedprox --clients 2 --extra --lr 0.01 --local_epochs 3 --mu 0.01 --rounds 80 --seed 101
+v3/long/S1/fedprox/s102|--mode fl --model fenet5 --method fedprox --clients 2 --extra --lr 0.01 --local_epochs 3 --mu 0.01 --rounds 80 --seed 102
+v3/long/S1/fedprox/s103|--mode fl --model fenet5 --method fedprox --clients 2 --extra --lr 0.01 --local_epochs 3 --mu 0.01 --rounds 80 --seed 103
+v3/long/S1/fedprox/s104|--mode fl --model fenet5 --method fedprox --clients 2 --extra --lr 0.01 --local_epochs 3 --mu 0.01 --rounds 80 --seed 104
+v3/long/S2/fedavg/s100|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --rounds 80 --seed 100
+v3/long/S2/fedavg/s101|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --rounds 80 --seed 101
+v3/long/S2/fedavg/s102|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --rounds 80 --seed 102
+v3/long/S2/fedavg/s103|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --rounds 80 --seed 103
+v3/long/S2/fedavg/s104|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --rounds 80 --seed 104
+v3/long/S2/fedbn/s100|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --rounds 80 --seed 100
+v3/long/S2/fedbn/s101|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --rounds 80 --seed 101
+v3/long/S2/fedbn/s102|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --rounds 80 --seed 102
+v3/long/S2/fedbn/s103|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --rounds 80 --seed 103
+v3/long/S2/fedbn/s104|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --rounds 80 --seed 104
+v3/long/S2/fedprox/s100|--mode fl --model fenet5 --method fedprox --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --mu 1.0 --rounds 80 --seed 100
+v3/long/S2/fedprox/s101|--mode fl --model fenet5 --method fedprox --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --mu 1.0 --rounds 80 --seed 101
+v3/long/S2/fedprox/s102|--mode fl --model fenet5 --method fedprox --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --mu 1.0 --rounds 80 --seed 102
+v3/long/S2/fedprox/s103|--mode fl --model fenet5 --method fedprox --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --mu 1.0 --rounds 80 --seed 103
+v3/long/S2/fedprox/s104|--mode fl --model fenet5 --method fedprox --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 3 --mu 1.0 --rounds 80 --seed 104
+v3/long/S3/fedavg/s100|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --rounds 80 --seed 100
+v3/long/S3/fedavg/s101|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --rounds 80 --seed 101
+v3/long/S3/fedavg/s102|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --rounds 80 --seed 102
+v3/long/S3/fedavg/s103|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --rounds 80 --seed 103
+v3/long/S3/fedavg/s104|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --rounds 80 --seed 104
+v3/long/S3/fedbn/s100|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --rounds 80 --seed 100
+v3/long/S3/fedbn/s101|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --rounds 80 --seed 101
+v3/long/S3/fedbn/s102|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --rounds 80 --seed 102
+v3/long/S3/fedbn/s103|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --rounds 80 --seed 103
+v3/long/S3/fedbn/s104|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 3 --rounds 80 --seed 104
+v3/long/S3/fedprox/s100|--mode fl --model fenet5 --method fedprox --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --mu 0.1 --rounds 80 --seed 100
+v3/long/S3/fedprox/s101|--mode fl --model fenet5 --method fedprox --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --mu 0.1 --rounds 80 --seed 101
+v3/long/S3/fedprox/s102|--mode fl --model fenet5 --method fedprox --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --mu 0.1 --rounds 80 --seed 102
+v3/long/S3/fedprox/s103|--mode fl --model fenet5 --method fedprox --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --mu 0.1 --rounds 80 --seed 103
+v3/long/S3/fedprox/s104|--mode fl --model fenet5 --method fedprox --clients 10 --alpha 0 --lr 0.03 --local_epochs 3 --mu 0.1 --rounds 80 --seed 104
+v3/edge/S1/local/lr0.1_E3_s100|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.1 --local_epochs 3 --seed 100
+v3/edge/S1/local/lr0.1_E3_s101|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.1 --local_epochs 3 --seed 101
+v3/edge/S1/local/lr0.1_E3_s102|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.1 --local_epochs 3 --seed 102
+v3/edge/S1/local/lr0.1_E3_s103|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.1 --local_epochs 3 --seed 103
+v3/edge/S1/local/lr0.1_E3_s104|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.1 --local_epochs 3 --seed 104
+v3/edge/S1/local/lr0.03_E5_s100|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 5 --seed 100
+v3/edge/S1/local/lr0.03_E5_s101|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 5 --seed 101
+v3/edge/S1/local/lr0.03_E5_s102|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 5 --seed 102
+v3/edge/S1/local/lr0.03_E5_s103|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 5 --seed 103
+v3/edge/S1/local/lr0.03_E5_s104|--mode fl --model fenet5 --method local --clients 2 --extra --lr 0.03 --local_epochs 5 --seed 104
+v3/edge/S1/fedavg/lr0.003_E3_s100|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.003 --local_epochs 3 --seed 100
+v3/edge/S1/fedavg/lr0.003_E3_s101|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.003 --local_epochs 3 --seed 101
+v3/edge/S1/fedavg/lr0.003_E3_s102|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.003 --local_epochs 3 --seed 102
+v3/edge/S1/fedavg/lr0.003_E3_s103|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.003 --local_epochs 3 --seed 103
+v3/edge/S1/fedavg/lr0.003_E3_s104|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.003 --local_epochs 3 --seed 104
+v3/edge/S1/fedavg/lr0.01_E5_s100|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 5 --seed 100
+v3/edge/S1/fedavg/lr0.01_E5_s101|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 5 --seed 101
+v3/edge/S1/fedavg/lr0.01_E5_s102|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 5 --seed 102
+v3/edge/S1/fedavg/lr0.01_E5_s103|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 5 --seed 103
+v3/edge/S1/fedavg/lr0.01_E5_s104|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 5 --seed 104
+v3/edge/S1/fedbn/lr0.003_E3_s100|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.003 --local_epochs 3 --seed 100
+v3/edge/S1/fedbn/lr0.003_E3_s101|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.003 --local_epochs 3 --seed 101
+v3/edge/S1/fedbn/lr0.003_E3_s102|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.003 --local_epochs 3 --seed 102
+v3/edge/S1/fedbn/lr0.003_E3_s103|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.003 --local_epochs 3 --seed 103
+v3/edge/S1/fedbn/lr0.003_E3_s104|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.003 --local_epochs 3 --seed 104
+v3/edge/S1/fedbn/lr0.01_E5_s100|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 5 --seed 100
+v3/edge/S1/fedbn/lr0.01_E5_s101|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 5 --seed 101
+v3/edge/S1/fedbn/lr0.01_E5_s102|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 5 --seed 102
+v3/edge/S1/fedbn/lr0.01_E5_s103|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 5 --seed 103
+v3/edge/S1/fedbn/lr0.01_E5_s104|--mode fl --model fenet5 --method fedbn --clients 2 --extra --lr 0.01 --local_epochs 5 --seed 104
+v3/edge/S1/fedper/lr0.003_E3_s100|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.003 --local_epochs 3 --seed 100
+v3/edge/S1/fedper/lr0.003_E3_s101|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.003 --local_epochs 3 --seed 101
+v3/edge/S1/fedper/lr0.003_E3_s102|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.003 --local_epochs 3 --seed 102
+v3/edge/S1/fedper/lr0.003_E3_s103|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.003 --local_epochs 3 --seed 103
+v3/edge/S1/fedper/lr0.003_E3_s104|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.003 --local_epochs 3 --seed 104
+v3/edge/S1/fedper/lr0.01_E5_s100|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 5 --seed 100
+v3/edge/S1/fedper/lr0.01_E5_s101|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 5 --seed 101
+v3/edge/S1/fedper/lr0.01_E5_s102|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 5 --seed 102
+v3/edge/S1/fedper/lr0.01_E5_s103|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 5 --seed 103
+v3/edge/S1/fedper/lr0.01_E5_s104|--mode fl --model fenet5 --method fedper --clients 2 --extra --lr 0.01 --local_epochs 5 --seed 104
+v3/edge/S2/local/lr0.003_E3_s100|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.003 --local_epochs 3 --seed 100
+v3/edge/S2/local/lr0.003_E3_s101|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.003 --local_epochs 3 --seed 101
+v3/edge/S2/local/lr0.003_E3_s102|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.003 --local_epochs 3 --seed 102
+v3/edge/S2/local/lr0.003_E3_s103|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.003 --local_epochs 3 --seed 103
+v3/edge/S2/local/lr0.003_E3_s104|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.003 --local_epochs 3 --seed 104
+v3/edge/S2/local/lr0.01_E5_s100|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 5 --seed 100
+v3/edge/S2/local/lr0.01_E5_s101|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 5 --seed 101
+v3/edge/S2/local/lr0.01_E5_s102|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 5 --seed 102
+v3/edge/S2/local/lr0.01_E5_s103|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 5 --seed 103
+v3/edge/S2/local/lr0.01_E5_s104|--mode fl --model fenet5 --method local --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 5 --seed 104
+v3/edge/S2/fedavg/lr0.1_E3_s100|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.1 --local_epochs 3 --seed 100
+v3/edge/S2/fedavg/lr0.1_E3_s101|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.1 --local_epochs 3 --seed 101
+v3/edge/S2/fedavg/lr0.1_E3_s102|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.1 --local_epochs 3 --seed 102
+v3/edge/S2/fedavg/lr0.1_E3_s103|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.1 --local_epochs 3 --seed 103
+v3/edge/S2/fedavg/lr0.1_E3_s104|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.1 --local_epochs 3 --seed 104
+v3/edge/S2/fedavg/lr0.03_E5_s100|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 5 --seed 100
+v3/edge/S2/fedavg/lr0.03_E5_s101|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 5 --seed 101
+v3/edge/S2/fedavg/lr0.03_E5_s102|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 5 --seed 102
+v3/edge/S2/fedavg/lr0.03_E5_s103|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 5 --seed 103
+v3/edge/S2/fedavg/lr0.03_E5_s104|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 5 --seed 104
+v3/edge/S2/fedbn/lr0.1_E3_s100|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.1 --local_epochs 3 --seed 100
+v3/edge/S2/fedbn/lr0.1_E3_s101|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.1 --local_epochs 3 --seed 101
+v3/edge/S2/fedbn/lr0.1_E3_s102|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.1 --local_epochs 3 --seed 102
+v3/edge/S2/fedbn/lr0.1_E3_s103|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.1 --local_epochs 3 --seed 103
+v3/edge/S2/fedbn/lr0.1_E3_s104|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.1 --local_epochs 3 --seed 104
+v3/edge/S2/fedbn/lr0.03_E5_s100|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 5 --seed 100
+v3/edge/S2/fedbn/lr0.03_E5_s101|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 5 --seed 101
+v3/edge/S2/fedbn/lr0.03_E5_s102|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 5 --seed 102
+v3/edge/S2/fedbn/lr0.03_E5_s103|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 5 --seed 103
+v3/edge/S2/fedbn/lr0.03_E5_s104|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0.3 --lr 0.03 --local_epochs 5 --seed 104
+v3/edge/S2/fedper/lr0.003_E3_s100|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.003 --local_epochs 3 --seed 100
+v3/edge/S2/fedper/lr0.003_E3_s101|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.003 --local_epochs 3 --seed 101
+v3/edge/S2/fedper/lr0.003_E3_s102|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.003 --local_epochs 3 --seed 102
+v3/edge/S2/fedper/lr0.003_E3_s103|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.003 --local_epochs 3 --seed 103
+v3/edge/S2/fedper/lr0.003_E3_s104|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.003 --local_epochs 3 --seed 104
+v3/edge/S2/fedper/lr0.01_E5_s100|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 5 --seed 100
+v3/edge/S2/fedper/lr0.01_E5_s101|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 5 --seed 101
+v3/edge/S2/fedper/lr0.01_E5_s102|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 5 --seed 102
+v3/edge/S2/fedper/lr0.01_E5_s103|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 5 --seed 103
+v3/edge/S2/fedper/lr0.01_E5_s104|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0.3 --lr 0.01 --local_epochs 5 --seed 104
+v3/edge/S3/local/lr0.003_E3_s100|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.003 --local_epochs 3 --seed 100
+v3/edge/S3/local/lr0.003_E3_s101|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.003 --local_epochs 3 --seed 101
+v3/edge/S3/local/lr0.003_E3_s102|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.003 --local_epochs 3 --seed 102
+v3/edge/S3/local/lr0.003_E3_s103|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.003 --local_epochs 3 --seed 103
+v3/edge/S3/local/lr0.003_E3_s104|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.003 --local_epochs 3 --seed 104
+v3/edge/S3/local/lr0.01_E5_s100|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 5 --seed 100
+v3/edge/S3/local/lr0.01_E5_s101|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 5 --seed 101
+v3/edge/S3/local/lr0.01_E5_s102|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 5 --seed 102
+v3/edge/S3/local/lr0.01_E5_s103|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 5 --seed 103
+v3/edge/S3/local/lr0.01_E5_s104|--mode fl --model fenet5 --method local --clients 10 --alpha 0 --lr 0.01 --local_epochs 5 --seed 104
+v3/edge/S3/fedavg/lr0.1_E3_s100|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.1 --local_epochs 3 --seed 100
+v3/edge/S3/fedavg/lr0.1_E3_s101|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.1 --local_epochs 3 --seed 101
+v3/edge/S3/fedavg/lr0.1_E3_s102|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.1 --local_epochs 3 --seed 102
+v3/edge/S3/fedavg/lr0.1_E3_s103|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.1 --local_epochs 3 --seed 103
+v3/edge/S3/fedavg/lr0.1_E3_s104|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.1 --local_epochs 3 --seed 104
+v3/edge/S3/fedavg/lr0.03_E5_s100|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 5 --seed 100
+v3/edge/S3/fedavg/lr0.03_E5_s101|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 5 --seed 101
+v3/edge/S3/fedavg/lr0.03_E5_s102|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 5 --seed 102
+v3/edge/S3/fedavg/lr0.03_E5_s103|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 5 --seed 103
+v3/edge/S3/fedavg/lr0.03_E5_s104|--mode fl --model fenet5 --method fedavg --clients 10 --alpha 0 --lr 0.03 --local_epochs 5 --seed 104
+v3/edge/S3/fedbn/lr0.003_E3_s100|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.003 --local_epochs 3 --seed 100
+v3/edge/S3/fedbn/lr0.003_E3_s101|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.003 --local_epochs 3 --seed 101
+v3/edge/S3/fedbn/lr0.003_E3_s102|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.003 --local_epochs 3 --seed 102
+v3/edge/S3/fedbn/lr0.003_E3_s103|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.003 --local_epochs 3 --seed 103
+v3/edge/S3/fedbn/lr0.003_E3_s104|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.003 --local_epochs 3 --seed 104
+v3/edge/S3/fedbn/lr0.01_E5_s100|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 5 --seed 100
+v3/edge/S3/fedbn/lr0.01_E5_s101|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 5 --seed 101
+v3/edge/S3/fedbn/lr0.01_E5_s102|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 5 --seed 102
+v3/edge/S3/fedbn/lr0.01_E5_s103|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 5 --seed 103
+v3/edge/S3/fedbn/lr0.01_E5_s104|--mode fl --model fenet5 --method fedbn --clients 10 --alpha 0 --lr 0.01 --local_epochs 5 --seed 104
+v3/edge/S3/fedper/lr0.003_E3_s100|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.003 --local_epochs 3 --seed 100
+v3/edge/S3/fedper/lr0.003_E3_s101|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.003 --local_epochs 3 --seed 101
+v3/edge/S3/fedper/lr0.003_E3_s102|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.003 --local_epochs 3 --seed 102
+v3/edge/S3/fedper/lr0.003_E3_s103|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.003 --local_epochs 3 --seed 103
+v3/edge/S3/fedper/lr0.003_E3_s104|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.003 --local_epochs 3 --seed 104
+v3/edge/S3/fedper/lr0.01_E5_s100|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 5 --seed 100
+v3/edge/S3/fedper/lr0.01_E5_s101|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 5 --seed 101
+v3/edge/S3/fedper/lr0.01_E5_s102|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 5 --seed 102
+v3/edge/S3/fedper/lr0.01_E5_s103|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 5 --seed 103
+v3/edge/S3/fedper/lr0.01_E5_s104|--mode fl --model fenet5 --method fedper --clients 10 --alpha 0 --lr 0.01 --local_epochs 5 --seed 104
