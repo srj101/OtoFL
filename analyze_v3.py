@@ -247,6 +247,95 @@ def untouched_perclass(rs):
     return out
 
 
+
+# ------------------------------------------------------------------ fold-0 / secondary helpers
+def runs_at(path_tpl, rnd):
+    out = {}
+    for seed in SEEDS:
+        d = load(path_tpl.format(seed=seed))
+        if d is not None:
+            try:
+                out[(seed, 0)] = (d, ck(d, rnd))
+            except StopIteration:
+                pass
+    return out
+
+
+def v2_fold0(key, sub):
+    s = sel2.get(key)
+    return runs_at(f"{R1}/v2/{sub}/{s['name']}_s{{seed}}.json", s["round"]) if s else {}
+
+
+def v3_sel(key, sub):
+    s = sel3.get(key)
+    return (runs_at(f"{R3}/v3/{sub}/{s['name']}_s{{seed}}.json", s["round"]), s) if s else ({}, None)
+
+
+def paired_seed(A_, B_, metric="f1"):
+    """Exploratory fold-0 comparison: plain paired t over the five seeds (no CV correction needed, one split per seed)."""
+    ks = sorted(set(A_) & set(B_))
+    if len(ks) < 2:
+        return None
+    a = np.array([run_metrics(*A_[k]).get(metric, np.nan) for k in ks]); b = np.array([run_metrics(*B_[k]).get(metric, np.nan) for k in ks])
+    d = a - b; d = d[~np.isnan(d)]
+    if len(d) < 2:
+        return None
+    se = d.std(ddof=1) / math.sqrt(len(d)); tq = stats.t.ppf(0.975, len(d) - 1)
+    p = float(2 * stats.t.sf(abs(d.mean() / se), len(d) - 1)) if se > 0 else float(d.mean() == 0)
+    return dict(diff=float(d.mean()), ci=[float(d.mean() - tq * se), float(d.mean() + tq * se)], p=p, n=len(d), a_better=int((d > 0).sum()),
+                a=msd(a.tolist()), b=msd(b.tolist()))
+
+
+def aom_site1(rs):
+    tp = n = 0
+    for d, c in rs.values():
+        ids, y, P, site = arrays(d, c); k = (site == 1) & (y == AOM)
+        tp += int((P[k].argmax(1) == AOM).sum()); n += int(k.sum())
+    return dict(tp=tp, n=n, sens=tp / n if n else None)
+
+
+def dp_cell(rs):
+    if not rs:
+        return None
+    S, _ = summarise(rs)
+    eps = [d["eps_spent"] for d, _ in rs.values() if d.get("eps_spent")]
+    sig = [d["sigma"] for d, _ in rs.values() if d.get("sigma") is not None]
+    return dict(n=S["n"], f1=S["mean_sd"].get("f1"), f1_site0=S["mean_sd"].get("f1_site0"), f1_site1=S["mean_sd"].get("f1_site1"),
+                aom_site1=aom_site1(rs), eps_spent_per_client=np.mean(eps, 0).tolist() if eps else None,
+                sigma_per_client=np.mean(sig, 0).tolist() if sig else None)
+
+
+def cross_cell(method):
+    """S1 cross-site recognition: client k's model scored on the other site's test images (fold 0, v2 config)."""
+    s = sel2.get(f"fenet5/S1/{method}")
+    if not s:
+        return None
+    L = {0: [], 1: []}; aom = dict(tp=0, n=0)
+    for seed in SEEDS:
+        d = load(f"{R3}/v3/cross/S1/{method}/s{seed}.json")
+        if d is None:
+            continue
+        e = ck(d, s["round"]).get("extra") or {}
+        for k in (0, 1):
+            if f"cross_site{k}" not in e:
+                continue
+            ids = np.array(e[f"cross_site{k}_ids"]); y = np.array(d["labels_all"])[ids]; p = np.array(e[f"cross_site{k}"]).argmax(1)
+            L[k].append(mf1(y, p))
+            if k == 0:  # Chilean model on Turkish test images
+                m = y == AOM; aom["tp"] += int((p[m] == AOM).sum()); aom["n"] += int(m.sum())
+    return dict(chile_model_on_turkey_f1=msd(L[0]), turkey_model_on_chile_f1=msd(L[1]), chile_model_turkish_aom=aom, n_seeds=len(L[0]))
+
+
+def siteid3(name):
+    L = []
+    for seed in SEEDS:
+        d = load(f"{R3}/v3/siteid/{name}_s{seed}.json")
+        if d is None:
+            continue
+        c = d["ckpts"][-1]; ids = np.array(c["test_ids"]); y = np.array(d["labels_all"])[ids]; pr = np.array(c["test_probs"])
+        L.append(dict(auc=float(roc_auc_score(y, pr[:, 1])), bacc=float(bacc(y, pr.argmax(1)))))
+    return dict(auc=msd([l["auc"] for l in L]), bacc=msd([l["bacc"] for l in L]), n_seeds=len(L))
+
 # ------------------------------------------------------------------ main
 if __name__ == "__main__":
     A = dict(cells={}, confirmatory={}, confirmatory_sitebal={}, confirmatory_S2_common={}, controls={}, shared={}, exploratory={},
@@ -305,6 +394,55 @@ if __name__ == "__main__":
             A["perclass"][f"{s}/{m}"] = {f"site{k}": perclass_site(rs, k) for k in (0, 1)}
         if rs and s == "S1":
             A["untouched_perclass"][f"S1/{m}"] = untouched_perclass(rs)
+    # ---- DP: v2 arms, per-client sigma, clip-only
+    for m in ("fedavg", "local"):
+        for e in ("eps0", "eps2", "eps4", "eps8"):
+            A["dp"][f"v2 {m} {e}"] = dp_cell(v2_fold0(f"dp/{m}/{e}", f"dp/{m}"))
+    for e in ("eps2", "eps4", "eps8"):
+        rs, _ = v3_sel(f"dp/fedavg_own/{e}", "dp/fedavg_own"); A["dp"][f"fedavg_own {e}"] = dp_cell(rs)
+        if rs:
+            A["dp"][f"fedavg_own - fedavg {e}"] = paired_seed(rs, v2_fold0(f"dp/fedavg/{e}", "dp/fedavg"))
+            A["dp"][f"fedavg_own - local {e}"] = paired_seed(rs, v2_fold0(f"dp/local/{e}", "dp/local"))
+    for m in ("fedavg", "local"):
+        rs, _ = v3_sel(f"dp/{m}/clip", f"dp/{m}"); A["dp"][f"{m} clip-only"] = dp_cell(rs)
+        if rs:
+            A["dp"][f"{m} clip-only - non-private"] = paired_seed(rs, v2_fold0(f"dp/{m}/eps0", f"dp/{m}"))
+    # ---- long runs (80 rounds) and grid-edge reselection
+    for sc in ("S1", "S2", "S3"):
+        for m in ("fedavg", "fedbn", "fedprox"):
+            rs, s3 = v3_sel(f"long/{sc}/{m}", f"long/{sc}/{m}")
+            if rs:
+                A["long"][f"{sc}/{m}"] = dict(round=s3["round"], cmp_vs_40=paired_seed(rs, v2_fold0(f"fenet5/{sc}/{m}", f"fenet5/{sc}/{m}")))
+        for m in ("local", "fedavg", "fedbn", "fedper"):
+            s3 = sel3.get(f"edge/{sc}/{m}"); s2 = sel2.get(f"fenet5/{sc}/{m}")
+            if not s3:
+                continue
+            changed = (s3["name"], s3["round"]) != (s2["name"], s2["round"])
+            sub = f"edge/{sc}/{m}" if not os.path.exists(f"{R1}/v2/fenet5/{sc}/{m}/{s3['name']}_s100.json") else f"fenet5/{sc}/{m}"
+            base = R3 if sub.startswith("edge") else R1
+            new = runs_at(f"{base}/{'v3' if base == R3 else 'v2'}/{sub}/{s3['name']}_s{{seed}}.json", s3["round"])
+            A["edge"][f"{sc}/{m}"] = dict(v2=f"{s2['name']}@{s2['round']}", reselected=f"{s3['name']}@{s3['round']}", changed=changed,
+                                         cmp=paired_seed(new, v2_fold0(f"fenet5/{sc}/{m}", f"fenet5/{sc}/{m}")) if changed else None)
+    # ---- fold-0 additions: FedRS and frozen DINOv2
+    for sc in ("S1", "S2", "S3"):
+        rs, _ = v3_sel(f"{sc}/fedrs", f"grid/{sc}/fedrs")
+        if rs:
+            A["fold0"][f"{sc}: fedrs - fedavg"] = paired_seed(rs, v2_fold0(f"fenet5/{sc}/fedavg", f"fenet5/{sc}/fedavg"))
+            A["fold0"][f"{sc}: fedbn - fedrs"] = paired_seed(v2_fold0(f"fenet5/{sc}/fedbn", f"fenet5/{sc}/fedbn"), rs)
+    dino = {m: v3_sel(f"dino/{m}", f"grid/dino/{m}")[0] for m in ("local", "fedavg", "central")}
+    for m, rs in dino.items():
+        if rs:
+            A["fold0"][f"dino {m}"] = summarise(rs)[0]
+            A["fold0"][f"dino {m} aom_site1"] = aom_site1(rs)
+    if dino["fedavg"] and dino["local"]:
+        A["fold0"]["dino: fedavg - local"] = paired_seed(dino["fedavg"], dino["local"])
+        A["fold0"]["dino: fedavg - local (site 1)"] = paired_seed(dino["fedavg"], dino["local"], "f1_site1")
+    if dino["fedavg"]:
+        A["fold0"]["dino fedavg - fenet5 fedavg"] = paired_seed(dino["fedavg"], v2_fold0("fenet5/S1/fedavg", "fenet5/S1/fedavg"))
+    # ---- cross-site recognition and site identification without colour / borders
+    for m in ("local", "fedavg", "fedbn", "fedper", "fedper_head", "fedrep", "ditto"):
+        A["cross"][m] = cross_cell(m)
+    A["siteid"] = {n: siteid3(n) for n in ("gray", "mask")}
     json.dump(A, open(f"{OUT}/ana_v3.json", "w"), indent=1, default=float)
     print("confirmatory (corrected repeated-CV t, Holm):")
     for n, c in A["confirmatory"].items():

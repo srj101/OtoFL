@@ -23,8 +23,8 @@ info = {}
 
 
 def add(key, f):
-    m = re.match(r"(.*)_s(\d+)$", os.path.basename(f)[:-5])
-    name, seed = m.group(1), int(m.group(2))
+    m = re.match(r"(?:(.*)_)?s(\d+)$", os.path.basename(f)[:-5])
+    name, seed = (m.group(1) or "base"), int(m.group(2))
     d = json.load(open(f)); a = d["args"]
     cfg = (a["local_epochs"], a["lr"], tuple((k, a[k]) for k in OWN.get(a["method"], [])))
     info[(key, cfg)] = dict(lr=a["lr"], E=a["local_epochs"], extra={k: v for k, v in cfg[2]}, name=name, model=a["model"],
