@@ -4,9 +4,44 @@
 
 Code for the paper
 
-> Md. Salim Reza Joy, Nusrat Faruqi. **When does federated learning help otoscopy? A two-hospital benchmark of federated strategies and differential privacy.** Manuscript under review, 2026.
+> Md. Salim Reza Joy, Nusrat Faruqi. **When does federated learning help otoscopy? A retrospective multi-hospital benchmark of federated strategies and differential privacy.** Manuscript under review, 2026.
 
 OtoFL combines two public otoscopy datasets from hospitals in Chile and Turkey (1,142 images, five classes), groups near-duplicate video frames before splitting, and compares federated strategies (FedAvg, FedProx, SCAFFOLD, FedBN, AP-FedBN, SiloBN, FedPer, FedAvg with group normalisation) against local and centralised training, with optional sample-level differential privacy (DP-SGD). Every number, table and figure in the paper is produced by the scripts in this repository.
+
+## Revised analysis (v2)
+
+The revised paper reports only v2 results, produced under the frozen protocol in [`PROTOCOL_v2.md`](PROTOCOL_v2.md) (7 December 2026, with its two departures). The v1 code below is kept unchanged so that the earlier, exploratory results remain reproducible.
+
+| File | Purpose |
+|---|---|
+| `data_v2.py` | Downloads the two figshare collections, reads the two Kaggle collections, maps labels to five classes and builds the image cache. |
+| `curate_v2.py` | Links images within each collection by perceptual hash (≤ 10 bits), DINOv2 cosine (τ = 0.967, 0.95, 0.93) or KPJ session prefix, forms groups and writes the audit montages and the Turkish overlap table. |
+| `finalize_groups_v2.py` | Flags the untouched Turkish cohort (no hash or embedding link to the development release). |
+| `otofl2.py` | All v2 training and evaluation: 13 methods, Fenet5 and MobileNetV3-L, scenarios S1–S4, DP-SGD (local and federated), validation checkpoints, resource accounting, untouched-cohort and KPJ evaluation, shortcut options. |
+| `experiments/make_jobs_v2.py` | Writes the exact job lists (`experiments/jobs_v2_stage1.txt`, `jobs_v2_stage2.txt`). |
+| `run_jobs2.py` | Runs a job list on all visible GPUs within a time budget; restartable. |
+| `select_v2.py` | Chooses each configuration and checkpoint from validation predictions only and writes the selection log. |
+| `shortcut_color.py` | Colour-statistics baseline for diagnosis and hospital identity. |
+| `analyze_v2.py` | Metrics, two-level paired bootstrap, confirmatory family with Holm adjustment, external evaluation, thresholds, resources, DP summaries. |
+| `tables_v2.py`, `curves_v2.py` | Write every table and figure of the revised paper. |
+
+```bash
+python data_v2.py fetch work                                   # figshare collections; put the Kaggle ones in work/data/turkey956 and work/data/kpj
+python curate_v2.py work work/curate                           # groups, audit, overlap
+python finalize_groups_v2.py work/curate work/groups_v2_final.json
+python data_v2.py cache work work/groups_v2_final.json work/cache
+python experiments/make_jobs_v2.py stage1
+python run_jobs2.py work experiments/jobs_v2_stage1.txt s1     # 1,410 runs (we used six Kaggle T4x2 sessions)
+python select_v2.py work/res selected_v2.json                  # validation only
+python experiments/make_jobs_v2.py stage2 selected_v2.json
+python run_jobs2.py work experiments/jobs_v2_stage2.txt s2     # 165 secondary runs
+python shortcut_color.py work/cache work/res/color
+python analyze_v2.py work/res work/res selected_v2.json work/cache/cache_index.json work/ana
+python tables_v2.py work/ana/ana_v2.json PAPER_DIR
+python curves_v2.py selected_v2.json selected_v2_log.csv PAPER_DIR
+```
+
+`run_jobs2.py` runs `WORKDIR/otofl2.py`, so copy the `*.py` files into `work/` first. The released archive also contains the group files, split manifests, the selection log and the predictions of every v2 run, so the analysis can be re-run without training.
 
 ## Contents
 
