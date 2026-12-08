@@ -14,7 +14,7 @@ from sklearn.metrics import f1_score
 R, OUT = sys.argv[1], sys.argv[2]
 LOG = sys.argv[3] if len(sys.argv) > 3 else OUT.replace(".json", "_log.csv")
 
-scores = defaultdict(lambda: defaultdict(dict))   # key -> (cfg) -> seed -> {round: f1}
+scores = defaultdict(lambda: defaultdict(lambda: defaultdict(dict)))   # key -> cfg -> seed -> {round: f1}
 cfg_info = {}
 for f in sorted(glob.glob(os.path.join(R, "v2", "**", "*.json"), recursive=True)):
     rel = os.path.relpath(f, os.path.join(R, "v2"))[:-5]
