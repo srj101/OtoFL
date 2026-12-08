@@ -12,8 +12,10 @@ import numpy as np
 CLASSES = ["Normal", "Earwax", "AOM", "COM", "Myringosclerosis"]
 RES = 224
 IMG = (".jpg", ".jpeg", ".png", ".tif", ".tiff", ".bmp")
-FIGSHARE = {"chile": ("https://ndownloader.figshare.com/files/21793293", "datos.rar"),
-            "turkey": ("https://ndownloader.figshare.com/files/26200970", "eardrum.zip")}
+FIGSHARE = {"chile": ("21793293", "datos.rar"),
+            "turkey": ("26200970", "eardrum.zip")}
+FIGSHARE_URLS = ["https://api.figshare.com/v2/file/download/{}", "https://ndownloader.figshare.com/files/{}"]
+MAGIC = {".rar": b"Rar!", ".zip": b"PK"}
 MAP_CHILE = {"normal": "Normal", "earwax plug": "Earwax", "chronic otitis media": "COM", "myringosclerosis": "Myringosclerosis"}
 MAP_TURKEY = {"normal": "Normal", "earwax": "Earwax", "aom": "AOM", "csom": "COM", "miringoskleroz": "Myringosclerosis"}
 
@@ -45,9 +47,14 @@ def kpj_case(p):
 
 def fetch(W):
     os.makedirs(f"{W}/data/chile", exist_ok=True); os.makedirs(f"{W}/data/turkey", exist_ok=True)
-    for name, (url, fn) in FIGSHARE.items():
-        if not os.path.exists(f"{W}/{fn}"):
-            subprocess.run(["curl", "-sL", "-o", f"{W}/{fn}", url], check=True)
+    for name, (fid, fn) in FIGSHARE.items():
+        magic = MAGIC[os.path.splitext(fn)[1]]
+        for url in FIGSHARE_URLS:  # the official API first; the public link as a fallback
+            if os.path.exists(f"{W}/{fn}") and open(f"{W}/{fn}", "rb").read(4).startswith(magic):
+                break
+            subprocess.run(["curl", "-sL", "-o", f"{W}/{fn}", url.format(fid)], check=False)
+        if not open(f"{W}/{fn}", "rb").read(4).startswith(magic):
+            raise SystemExit(f"could not download {fn} from figshare")
     if not glob.glob(f"{W}/data/chile/**/*.png", recursive=True) and not glob.glob(f"{W}/data/chile/**/*.jpg", recursive=True):
         try:
             subprocess.run(f"cd {W}/data/chile && unrar x -o+ -inul {W}/datos.rar", shell=True, check=True)
