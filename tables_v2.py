@@ -223,7 +223,7 @@ write("v2_shared_rows.tex", "\n".join(rows) + "\n")
 
 # ---------------------------------------------------------------- prior shift (S2, S3 and alpha variants): own vs common test
 rows = []
-for lab, src in (("S3 (IID)", None), ("$\\alpha=1.0$", "alpha1.0"), ("S2, $\\alpha=0.3$", None), ("$\\alpha=0.1$", "alpha0.1")):
+for lab, src in (("S3 (IID)", None), ("S2, $\\alpha=1.0$", "alpha1.0"), ("S2, $\\alpha=0.3$", None), ("S2, $\\alpha=0.1$", "alpha0.1")):
     for m in ("local", "fedavg", "fedbn", "fedper", "ditto"):
         if src is None:
             k = key("fenet5", "S3" if lab.startswith("S3") else "S2", m); d = D.get(k)
