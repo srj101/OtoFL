@@ -268,7 +268,10 @@ def v2_fold0(key, sub):
 
 def v3_sel(key, sub):
     s = sel3.get(key)
-    return (runs_at(f"{R3}/v3/{sub}/{s['name']}_s{{seed}}.json", s["round"]), s) if s else ({}, None)
+    if not s:
+        return {}, None
+    stem = "" if s["name"] == "base" else f"{s['name']}_"  # unprefixed runs (e.g. long/*/s100.json) are selected as "base"
+    return runs_at(f"{R3}/v3/{sub}/{stem}s{{seed}}.json", s["round"]), s
 
 
 def paired_seed(A_, B_, metric="f1"):
