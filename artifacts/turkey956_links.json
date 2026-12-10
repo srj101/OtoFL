@@ -1,0 +1,2294 @@
+{
+"note": "Turkish-956 images linked to a development (Turkish-282) image: hash distance <= 10 bits, else cosine >= 0.95; derived from curate_v2.py overlap.json",
+"links": [
+{
+"rel_956": "Aom/aom_1.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0028.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_10.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0112.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_102.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0395.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Aom/aom_103.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0415.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Aom/aom_104.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0292.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Aom/aom_105.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0319.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Aom/aom_106.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0155.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Aom/aom_108.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0132.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Aom/aom_109.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0212.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Aom/aom_11.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0117.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_110.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0286.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Aom/aom_111.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0123.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Aom/aom_112.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0106.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Aom/aom_113.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0229.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Aom/aom_12.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0122.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_13.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0123.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_14.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0132.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_15.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0143.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_16.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0144.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_17.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0145.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_18.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0146.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_19.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0147.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_2.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0040.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_20.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0149.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_21.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0155.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_22.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0158.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_23.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0160.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_24.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0163.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_25.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0164.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_26.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0167.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_27.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0168.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_28.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0173.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_29.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0175.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_3.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0044.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_30.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0177.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_31.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0178.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_32.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0179.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_33.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0185.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_34.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0192.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_35.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0206.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_36.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0212.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_37.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0218.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_39.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0229.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_40.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0233.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_41.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0239.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_42.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0286.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_43.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0292.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_44.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0293.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_45.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0297.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_46.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0304.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_47.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0310.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_48.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0315.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_49.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0316.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_5.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0073.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_50.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0317.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_51.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0319.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_52.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0321.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_53.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0325.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_54.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0336.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_55.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0338.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_56.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0339.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_57.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0347.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_58.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0349.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_59.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0351.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_6.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0088.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_60.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0352.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_61.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0357.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_62.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0358.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_63.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0361.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_64.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0383.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_65.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0384.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_66.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0393.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_67.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0394.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_68.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0395.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_69.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0396.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_7.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0101.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_70.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0401.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_71.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0414.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_72.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0415.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_8.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0106.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_9.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0110.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Aom/aom_94.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0088.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Aom/aom_97.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0101.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Aom/aom_98.tiff",
+"label_956": "AOM",
+"dev_rel": "eardrum/Abnormal/AOM/100_0396.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Earwax/buson_1.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0031.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_10.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0082.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_106.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Normal/100_0290.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Earwax/buson_112.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0043.png",
+"dev_label": "Earwax",
+"by": "embedding"
+},
+{
+"rel_956": "Earwax/buson_116.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0127.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_12.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0095.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_13.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0096.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_14.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0127.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_15.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0182.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_19.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0207.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_2.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0032.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_20.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0209.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_21.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0226.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_28.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0302.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_29.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0330.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_3.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0042.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_32.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0362.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_33.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0364.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_36.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0375.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_4.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0043.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_5.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0044.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_6.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0051.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_8.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0063.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_9.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0081.png",
+"dev_label": "Earwax",
+"by": "hash"
+},
+{
+"rel_956": "Earwax/buson_93.tiff",
+"label_956": "Earwax",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0330.png",
+"dev_label": "Earwax",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_1.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0011.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_10.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0024.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_100.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0258.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_101.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0263.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_102.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0264.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_103.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0267.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_104.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0268.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_105.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0269.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_106.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0273.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_107.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0274.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_108.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0275.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_109.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0276.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_11.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0025.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_110.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0277.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_111.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0278.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_112.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0281.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_113.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0283.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_114.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0284.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_115.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0285.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_116.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0290.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_117.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0291.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_118.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0294.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_119.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0311.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_12.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0026.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_120.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0312.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_121.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0314.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_122.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0318.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_123.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0320.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_124.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0322.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_125.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0323.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_126.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0324.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_127.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0326.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_128.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0327.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_129.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0328.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_13.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0027.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_130.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0331.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_131.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0332.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_132.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0333.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_133.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0334.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_134.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0335.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_135.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0337.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_136.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0340.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_137.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0341.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_138.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0342.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_139.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0343.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_14.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0029.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_140.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0344.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_141.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0346.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_142.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0348.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_143.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0350.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_144.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0353.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_145.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0359.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_146.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0360.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_147.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0369.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_148.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0370.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_149.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0378.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_15.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0033.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_150.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0381.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_151.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0386.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_152.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0387.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_153.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0391.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_154.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0403.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_155.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0406.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_156.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0407.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_157.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0409.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_158.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0410.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_159.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0411.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_16.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Abnormal/Miringoskleroz/100_0036.png",
+"dev_label": "Myringosclerosis",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_17.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0038.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_18.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0039.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_19.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0045.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_2.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0012.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_20.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0047.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_21.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0048.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_22.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0050.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_23.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0053.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_24.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0055.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_25.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0057.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_26.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0058.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_27.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0060.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_28.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0061.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_29.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0062.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_3.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0016.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_30.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0064.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_302.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0087.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_31.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0065.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_310.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0090.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_311.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0091.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_312.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0105.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_313.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0170.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_314.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0320.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_315.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0323.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_316.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0332.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_317.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0333.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_319.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0334.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_32.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0067.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_320.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0362.png",
+"dev_label": "Earwax",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_322.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Abnormal/AOM/100_0414.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_33.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0068.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_34.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0070.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_340.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0047.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_35.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0071.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_351.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0050.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_36.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0074.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_362.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Abnormal/Earwax/100_0051.png",
+"dev_label": "Earwax",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_37.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0075.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_38.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0077.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_39.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0078.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_4.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0017.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_40.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0079.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_406.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0104.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_409.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0086.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_41.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0080.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_414.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0053.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_418.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Abnormal/AOM/100_0110.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_42.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0086.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_421.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0125.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_422.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0107.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_425.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0116.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_429.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Abnormal/AOM/100_0122.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_43.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0087.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_430.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0108.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_432.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0109.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_44.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0090.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_45.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0091.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_46.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0092.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_47.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0093.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_48.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0097.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_49.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0099.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_496.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Abnormal/AOM/100_0110.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_499.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0125.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_5.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0019.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_50.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0100.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_502.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0116.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_507.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Abnormal/AOM/100_0122.png",
+"dev_label": "AOM",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_508.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0108.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_51.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0104.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_510.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0109.png",
+"dev_label": "Normal",
+"by": "embedding"
+},
+{
+"rel_956": "Normal/normal_511.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0011.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_512.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0012.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_513.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0016.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_515.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0017.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_516.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0019.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_517.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0020.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_518.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0021.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_519.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0022.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_52.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0105.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_520.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0023.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_521.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0024.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_522.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0025.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_523.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0026.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_524.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0027.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_526.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0029.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_527.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0033.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_528.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Abnormal/Miringoskleroz/100_0036.png",
+"dev_label": "Myringosclerosis",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_529.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0038.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_53.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0107.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_530.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0039.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_531.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0045.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_532.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0047.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_533.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0048.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_534.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0050.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_535.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0053.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_54.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0108.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_55.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0109.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_56.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0111.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_57.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0115.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_58.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0116.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_59.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Abnormal/AOM/100_0117.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_6.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0020.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_60.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0118.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_61.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0124.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_62.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0125.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_63.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0128.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_64.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0129.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_65.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0136.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_66.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0137.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_67.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Abnormal/AOM/100_0163.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_68.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Abnormal/AOM/100_0164.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_69.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Abnormal/AOM/100_0168.png",
+"dev_label": "AOM",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_7.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0021.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_70.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0169.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_71.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0170.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_72.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0171.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_73.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0183.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_74.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0189.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_75.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0191.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_76.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0194.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_77.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0195.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_78.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0200.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_79.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0205.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_8.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0022.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_80.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0208.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_81.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0210.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_82.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0211.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_83.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0217.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_84.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0222.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_85.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0224.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_86.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0225.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_87.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0230.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_88.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0232.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_89.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0235.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_9.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0023.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_90.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0238.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_91.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0241.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_92.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0242.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_93.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0243.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_94.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0244.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_95.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0245.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_96.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0246.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_97.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0247.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_98.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0248.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "Normal/normal_99.tiff",
+"label_956": "Normal",
+"dev_rel": "eardrum/Normal/100_0255.png",
+"dev_label": "Normal",
+"by": "hash"
+},
+{
+"rel_956": "tympanoskleros/yamavekalker_1.tiff",
+"label_956": "Myringosclerosis",
+"dev_rel": "eardrum/Abnormal/Miringoskleroz/100_0035.png",
+"dev_label": "Myringosclerosis",
+"by": "hash"
+},
+{
+"rel_956": "tympanoskleros/yamavekalker_2.tiff",
+"label_956": "Myringosclerosis",
+"dev_rel": "eardrum/Abnormal/Miringoskleroz/100_0036.png",
+"dev_label": "Myringosclerosis",
+"by": "hash"
+},
+{
+"rel_956": "tympanoskleros/yamavekalker_28.tiff",
+"label_956": "Myringosclerosis",
+"dev_rel": "eardrum/Abnormal/Miringoskleroz/100_0254.png",
+"dev_label": "Myringosclerosis",
+"by": "embedding"
+},
+{
+"rel_956": "tympanoskleros/yamavekalker_3.tiff",
+"label_956": "Myringosclerosis",
+"dev_rel": "eardrum/Abnormal/Miringoskleroz/100_0046.png",
+"dev_label": "Myringosclerosis",
+"by": "hash"
+},
+{
+"rel_956": "tympanoskleros/yamavekalker_4.tiff",
+"label_956": "Myringosclerosis",
+"dev_rel": "eardrum/Abnormal/Miringoskleroz/100_0254.png",
+"dev_label": "Myringosclerosis",
+"by": "hash"
+}
+]
+}

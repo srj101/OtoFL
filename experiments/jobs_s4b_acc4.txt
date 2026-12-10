@@ -1,0 +1,14 @@
+v4/cv/central/s100_f4|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 100 --fold 4
+v4/cv/central/s101_f4|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 101 --fold 4
+v4/cv/central/s102_f4|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 102 --fold 4
+v4/cv/central/s103_f4|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 103 --fold 4
+v4/cv/central/s104_f4|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 104 --fold 4
+v4/gn/central/lr0.03_E1_s100|--mode central --model fenet5_gn --lr 0.03 --local_epochs 1 --extra --seed 100
+v4/gn/S1/local/lr0.03_E1_s101|--mode fl --model fenet5_gn --method local --clients 2 --extra --lr 0.03 --local_epochs 1 --seed 101
+v4/gn/central/lr0.03_E1_s101|--mode central --model fenet5_gn --lr 0.03 --local_epochs 1 --extra --seed 101
+v4/gn/S1/local/lr0.03_E1_s102|--mode fl --model fenet5_gn --method local --clients 2 --extra --lr 0.03 --local_epochs 1 --seed 102
+v4/gn/central/lr0.03_E1_s102|--mode central --model fenet5_gn --lr 0.03 --local_epochs 1 --extra --seed 102
+v4/gn/S1/local/lr0.03_E1_s103|--mode fl --model fenet5_gn --method local --clients 2 --extra --lr 0.03 --local_epochs 1 --seed 103
+v4/gn/central/lr0.03_E1_s103|--mode central --model fenet5_gn --lr 0.03 --local_epochs 1 --extra --seed 103
+v4/gn/S1/local/lr0.03_E1_s104|--mode fl --model fenet5_gn --method local --clients 2 --extra --lr 0.03 --local_epochs 1 --seed 104
+v4/gn/central/lr0.03_E1_s104|--mode central --model fenet5_gn --lr 0.03 --local_epochs 1 --extra --seed 104

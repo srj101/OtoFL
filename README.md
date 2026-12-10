@@ -4,9 +4,31 @@
 
 Code for the paper
 
-> Md. Salim Reza Joy, Nusrat Faruqi. **When does federated learning help otoscopy? A retrospective multi-hospital benchmark of federated strategies and differential privacy.** Manuscript under review, 2026.
+> Md. Salim Reza Joy, Nusrat Faruqi. **When does federated learning help otoscopy? A retrospective benchmark of federated strategies and differential privacy across hospitals with different case mixes.** Manuscript under review, 2026.
 
-OtoFL uses four public otoscopy collections from three hospitals in Chile, Turkey and Malaysia: two development sites (Chile, 880 images; Turkey, 262), an untouched Turkish cohort of 494 images and an unseen hospital (KPJ, 594 images). Near-duplicate video frames are grouped before any split. The benchmark compares federated strategies (FedAvg, FedProx, SCAFFOLD, FedLA, FedBN, AP-FedBN, SiloBN, FedPer, FedRep, Ditto, FedRS, FedAvg with group normalisation or AdaBN) with local and centralised training, and adds example-level differential privacy (DP-SGD). Every number, table and figure in the paper is produced by the scripts in this repository.
+OtoFL uses four public otoscopy collections from three hospitals in Chile, Turkey and Malaysia: two development sites (Chile, 880 images; Turkey, 262), an untouched Turkish cohort of 494 images and an unseen hospital (KPJ, 594 images). Near-duplicate video frames are grouped before any split. The benchmark compares federated strategies (FedAvg, FedProx, SCAFFOLD, FedLA, FedBN, AP-FedBN, SiloBN, FedPer, FedRep, Ditto, FedRS, FedAvg with group normalisation or AdaBN, FedAvgM, FedAvg with local fine-tuning) with local and centralised training, and adds example-level differential privacy (DP-SGD). Every number, table and figure in the paper is produced by the scripts in this repository.
+
+## Review-stage references and corrected analysis (v4)
+
+After a further internal review we added 225 runs, each chosen with the same validation-only rule: centralised training on folds 1–4 of every repeat (the bound on what pooling can add over 25 splits); FedAvg followed by one epoch of local fine-tuning (`--method fedavg_ft`); FedAvg with server momentum (`--method fedavgm`); FedAvg with five local epochs for 80 rounds; local and centralised training of the group-normalisation backbone; and DP clipping arms at clipping norms 0.1, 1 and 10 and without clipping, with learning rates up to 0.8. The corrected repeated cross-validation t-test now uses the observed test-to-training ratio (0.31) and is also applied to fold-0 comparisons over five seeds.
+
+| File | Purpose |
+|---|---|
+| `experiments/mk_jobs_s4.py` | Writes the stage-4 job lists (`experiments/jobs_s4_*.txt`; `jobs_s4b_acc4.txt` holds the 14 jobs rerun after a time limit). |
+| `select_v4.py` | Validation-only selection for the stage-4 grids. |
+| `analyze_v4.py` | Observed-ratio corrected tests, folds 1–4 sensitivity, untouched-cohort group bootstrap, within-site AOM AUROC, 25-split operating thresholds with predictive values, relabelling check against the 956-image release, predicted-class shares under DP, stage-4 comparisons; also rewrites the v3 analysis with the observed ratio (`ana_v3_corrected.json`). |
+| `tables_v4.py` | Writes the `tables/v4_*_rows.tex` files. |
+| `artifacts/turkey956_links.json` | Links between development and 956-release Turkish images used for the relabelling check. |
+
+All 225 stage-4 runs finished; their predictions are in `predictions/v4_stage4.tar.xz`. To rebuild:
+
+```bash
+mkdir -p w4; tar -xJf predictions/v4_stage4.tar.xz -C w4
+python select_v4.py w3/res w4/res selected_v4.json
+python analyze_v4.py w1/res w3/res w4/res artifacts/selected_v2.json artifacts/selected_v3.json selected_v4.json artifacts/cache_index_v3.json ana4
+python tables_v4.py ana4/ana_v4.json PAPER_DIR artifacts/ana_v3.json
+python tables_v3.py ana4/ana_v3_corrected.json artifacts/selected_v2.json artifacts/selected_v3.json PAPER_DIR
+```
 
 ## Re-analysis with repeated cross-validation (v3)
 
@@ -30,7 +52,7 @@ python tables_v3.py ana3/ana_v3.json artifacts/selected_v2.json selected_v3.json
 
 ## Revised analysis (v2)
 
-The revised paper reports only v2 results, produced under the frozen protocol in [`PROTOCOL_v2.md`](PROTOCOL_v2.md) (7 December 2026, with its two departures). The v1 code below is kept unchanged so that the earlier, exploratory results remain reproducible.
+The revised paper reports only v2 results, produced under the frozen protocol in [`PROTOCOL_v2.md`](PROTOCOL_v2.md) (7 December 2026, with its three departures). The v1 code below is kept unchanged so that the earlier, exploratory results remain reproducible.
 
 | File | Purpose |
 |---|---|

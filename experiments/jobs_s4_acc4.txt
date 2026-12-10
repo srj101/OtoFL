@@ -1,0 +1,25 @@
+v4/e5r80/S1/fedavg/s100|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 5 --rounds 80 --ckpt_every 10 --seed 100
+v4/e5r80/S1/fedavg/s101|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 5 --rounds 80 --ckpt_every 10 --seed 101
+v4/e5r80/S1/fedavg/s102|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 5 --rounds 80 --ckpt_every 10 --seed 102
+v4/e5r80/S1/fedavg/s103|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 5 --rounds 80 --ckpt_every 10 --seed 103
+v4/e5r80/S1/fedavg/s104|--mode fl --model fenet5 --method fedavg --clients 2 --extra --lr 0.01 --local_epochs 5 --rounds 80 --ckpt_every 10 --seed 104
+v4/cv/central/s100_f1|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 100 --fold 1
+v4/cv/central/s101_f1|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 101 --fold 1
+v4/cv/central/s102_f1|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 102 --fold 1
+v4/cv/central/s103_f1|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 103 --fold 1
+v4/cv/central/s104_f1|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 104 --fold 1
+v4/cv/central/s100_f2|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 100 --fold 2
+v4/cv/central/s101_f2|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 101 --fold 2
+v4/cv/central/s102_f2|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 102 --fold 2
+v4/cv/central/s103_f2|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 103 --fold 2
+v4/cv/central/s104_f2|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 104 --fold 2
+v4/cv/central/s100_f3|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 100 --fold 3
+v4/cv/central/s101_f3|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 101 --fold 3
+v4/cv/central/s102_f3|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 102 --fold 3
+v4/cv/central/s103_f3|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 103 --fold 3
+v4/cv/central/s104_f3|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 104 --fold 3
+v4/cv/central/s100_f4|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 100 --fold 4
+v4/cv/central/s101_f4|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 101 --fold 4
+v4/cv/central/s102_f4|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 102 --fold 4
+v4/cv/central/s103_f4|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 103 --fold 4
+v4/cv/central/s104_f4|--mode central --model fenet5 --lr 0.03 --local_epochs 3 --extra --seed 104 --fold 4

@@ -1,7 +1,7 @@
 {
   "title": "OtoFL: a federated learning benchmark for otoscopy",
   "upload_type": "software",
-  "description": "Code, run arguments, duplicate groups, selection log, analysis outputs and the predictions of every run for the manuscript \"When does federated learning help otoscopy? A retrospective multi-hospital benchmark of federated strategies and differential privacy\" (under review). Version 2.0.0 accompanies the revised manuscript: images from four public otoscopy collections (Chile, two Turkish releases and a Malaysian hospital) are grouped by perceptual hashing and DINOv2 embeddings before splitting; eleven federated strategies are compared with local and centralised training, with a network trained from scratch and a pre-trained MobileNetV3-L, in two- and three-hospital and simulated ten-client scenarios, with validation-only selection under a frozen protocol, example-level differential privacy, an untouched cohort and an unseen hospital. The repository contains the training code, the exact arguments of all 1,575 runs, the scripts that write every table and figure, and the saved predictions, so the analysis can be re-run without training.",
+  "description": "Code, run arguments, duplicate groups, selection log, analysis outputs and the predictions of every run for the manuscript \"When does federated learning help otoscopy? A retrospective benchmark of federated strategies and differential privacy across hospitals with different case mixes\" (under review). Version 4.0.0 accompanies the revised manuscript: images from four public otoscopy collections (Chile, two Turkish releases and a Malaysian hospital) are grouped by perceptual hashing and DINOv2 embeddings before splitting; eleven federated strategies are compared with local and centralised training, with a network trained from scratch and a pre-trained MobileNetV3-L, in two- and three-hospital and simulated ten-client scenarios, with validation-only selection under a frozen protocol, example-level differential privacy, an untouched cohort and an unseen hospital. The repository contains the training code, the exact arguments of all 2,960 runs, the scripts that write every table and figure, and the saved predictions, so the analysis can be re-run without training.",
   "creators": [
     {
       "name": "Joy, Md. Salim Reza",
@@ -26,5 +26,5 @@
     "external validation",
     "data leakage"
   ],
-  "version": "3.0.1"
+  "version": "4.0.0"
 }

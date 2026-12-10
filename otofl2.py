@@ -384,8 +384,19 @@ def run(args):
         print("DP sigma", sigma, "eps", eps_spent, flush=True)
     bytes_up = bytes_down = 0
     ckpts = []
+    vel = {}  # FedAvgM server velocity (float parameters only; batch-norm statistics are averaged plainly)
+    param_names = {k for k, _ in gmodel.named_parameters()}
+
+    ft_cache = {}
 
     def client_model(k):
+        if M == "fedavg_ft":  # FedAvg model fine-tuned on client k's own training images (own generator, not counted as training)
+            if k not in ft_cache:
+                m = with_state(gmodel, client_local[k])
+                g2 = torch.Generator(device=DEV).manual_seed(args.seed * 1000 + 17 * k + len(ckpts))
+                run_epochs(m, X, y, ctr[k], args.ft_epochs, args.ft_lr, args.bs, g2, Counter())
+                ft_cache[k] = m
+            return ft_cache[k]
         if M == "ditto":
             return personal[k]
         if args.mode == "central":
@@ -395,6 +406,7 @@ def run(args):
         return with_state(gmodel, client_local[k])
 
     def checkpoint(r):
+        ft_cache.clear()
         rec = dict(round=r + 1, exposures=cnt.exposures, steps=cnt.steps)
         pv, lv, sv, pt, ids_t = [], [], [], [], []
         for k in range(K):
@@ -506,6 +518,12 @@ def run(args):
             mult = 2 if scaf else 1
             bytes_up += mult * shared_numel * 4; bytes_down += mult * shared_numel * 4
         new = average_states(states, weights)
+        if M == "fedavgm":  # server momentum, server learning rate 1 (Hsu et al., 2019)
+            for kk in shared_keys:
+                if kk in param_names:
+                    d = gstate[kk] - new[kk]
+                    vel[kk] = args.server_mom * vel.get(kk, torch.zeros_like(d)) + d
+                    new[kk] = gstate[kk] - vel[kk]
         for kk in local_keys:
             new[kk] = gstate[kk]
         gmodel.load_state_dict(new); gstate = new
@@ -548,6 +566,8 @@ def main():
     ap.add_argument("--gray", action="store_true"); ap.add_argument("--mask", action="store_true")
     ap.add_argument("--val_frac", type=float, default=0.2); ap.add_argument("--ckpt_every", type=int, default=10)
     ap.add_argument("--extra", action="store_true"); ap.add_argument("--cross_site", action="store_true")
+    ap.add_argument("--ft_epochs", type=int, default=1); ap.add_argument("--ft_lr", type=float, default=0.001)
+    ap.add_argument("--server_mom", type=float, default=0.9)
     args = ap.parse_args()
     OPT.gray, OPT.mask = args.gray, args.mask
     t0 = time.time()

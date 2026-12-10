@@ -137,7 +137,7 @@ def sens(x):
 rows = []
 for m in ("local", "fedavg", "fedbn", "silobn", "fedavg_adabn", "fedavg_gn", "fedper", "fedrep"):
     pc = A["perclass"].get(f"S1/{m}", {}).get("site1", {}); up = A["untouched_perclass"].get(f"S1/{m}", {})
-    rows.append(f"{NAME[m]} & {sens(pc.get('AOM'))} & {sens(pc.get('Normal'))} & {sens(pc.get('Earwax'))} & "
+    rows.append(f"{NAME[m]} & {sens(pc.get('AOM'))} & {sens(pc.get('Normal'))} & {sens(pc.get('Earwax'))} & {sens(pc.get('COM'))} & "
                 f"{sens(up.get('AOM'))} & {sens(up.get('Normal'))} & {sens(up.get('Myringosclerosis'))} \\\\")
 write("v3_perclass_rows.tex", rows)
 
@@ -195,6 +195,13 @@ for m in ("local", "fedavg", "central"):
     d = F0[f"dino {m}"]["mean_sd"]; a = F0[f"dino {m} aom_site1"]
     rows.append(f"S1 & DINOv2, {NAME[m]} & {pm(d['f1'])} & Site~1 {m1(d['f1_site0'])}; Site~2 {m1(d['f1_site1'])}; untouched "
                 f"{m1(d['f1_untouched'])}; Site~2 AOM {a['tp']}/{a['n']} \\\\")
+EN0 = dict(fedavg="FedAvg", fedbn="FedBN", fedper="FedPer", fedrep="FedRep", local="Local")
+for k, c in A["exploratory"].items():   # five-split exploratory comparisons (S2 FedRep was run on fold 0 only)
+    if c["n_splits"] == 25:
+        continue
+    sc, comp = k.split(": "); a_, b_ = comp.split(" - ")
+    rows.append("\\addlinespace[2pt]")
+    rows.append(f"{sc} & {EN0[a_]} & {pm(A['cells'][f'{sc}/{a_}']['mean_sd']['f1'])} & {EN0[a_]} $-$ {EN0[b_]} {100*c['diff']:+.1f} {iv(c['ci'])}, {c['a_better']}/{c['n_splits']} \\\\")
 write("v3_fold0_rows.tex", rows)
 
 # ------------------------------------------------ 80 rounds and grid edge (supplement)
@@ -234,6 +241,8 @@ write("v3_selected_rows.tex", rows)
 EN = dict(fedavg="FedAvg", fedbn="FedBN", fedper="FedPer", fedrep="FedRep", local="Local")
 rows = []
 for k, c in A["exploratory"].items():
+    if c["n_splits"] != 25:   # five-split comparisons belong to the fold-0 table, not this 25-split one
+        continue
     head, comp = k.split(": ")
     a, b = comp.split(" - ")
     lab = head.replace("site0", "Site~1").replace("site1", "Site~2")
