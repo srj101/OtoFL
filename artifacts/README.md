@@ -1,4 +1,4 @@
-# v2 artifacts
+# v2 and v3 artifacts
 
 Everything needed to re-run the v2 analysis without training. All files were written by the scripts in the repository root.
 
@@ -10,6 +10,10 @@ Everything needed to re-run the v2 analysis without training. All files were wri
 | `selected_v2.json`, `selected_v2_log.csv` | The configuration and checkpoint chosen for every method and scenario from validation predictions only, and the mean validation macro-F1 of every candidate. |
 | `ana_v2.json` | All metrics and statistical comparisons reported in the paper (`analyze_v2.py`). |
 | `errors_v2.json` | Error analyses: missed AOM and COM recall by KPJ sub-label (`errors_v2.py`). |
+| `runs_v3_stage3.txt` | The relative path and exact arguments of all 1,160 stage-3 (addendum) runs, one per line. |
+| `selected_v3.json`, `selected_v3_log.txt` | Validation-only selections of the addendum (controls, FedRS, DINOv2, shared-class task, DP arms, 80 rounds, extended grid) and the score of every candidate. |
+| `ana_v3.json` | All 25-split and addendum metrics and comparisons (`analyze_v3.py`). |
+| `cache_index_v3.json` | The image index used by `analyze_v3.py`. |
 | `overlap_ext.json` | The copy test of the 3,000-image Kaggle otoscopy set against the four collections (`overlap_ext.py`). |
 
 The predictions of every run are in `../predictions/` (`tar -xJf FILE` gives `res/...`, one JSON per run). Each JSON holds the run's arguments, the image ids and class probabilities on validation, test, untouched and KPJ images at every saved checkpoint, the per-site test ids (the split manifest of that seed), and measured computation and communication.

@@ -17,6 +17,16 @@ After internal review, and before any further run, [`PROTOCOL_v3_addendum.md`](P
 | `experiments/mk_jobs_s3.py` | Writes the stage-3 job lists (phase A: folds 1–4, control grids, DP, sensitivity; A2: FedRS, DINOv2, cross-site, site identification; B: folds 1–4 of the configurations selected in A). |
 | `select_v3.py` | Validation-only selection for the stage-3 grids. |
 | `analyze_v3.py` | Metrics over 25 splits, corrected t-test, Holm families, minimum detectable effects, calibration and AUROC. |
+| `tables_v3.py` | Writes every v3 table row file of the paper (`tables/v3_*_rows.tex`). |
+
+All 1,160 stage-3 runs finished. Their predictions are in `predictions/v3_stage3.tar.xz`; the selections, run arguments and analysis output are in `artifacts/` (`selected_v3.json`, `selected_v3_log.txt`, `runs_v3_stage3.txt`, `ana_v3.json`). To rebuild the v3 results without training:
+
+```bash
+mkdir -p w1 w3; for f in predictions/v2_*.tar.xz; do tar -xJf "$f" -C w1; done; tar -xJf predictions/v3_stage3.tar.xz -C w3
+python select_v3.py w1/res w3/res selected_v3.json > selected_v3_log.txt
+python analyze_v3.py w1/res w3/res artifacts/selected_v2.json selected_v3.json artifacts/cache_index_v3.json ana3
+python tables_v3.py ana3/ana_v3.json artifacts/selected_v2.json selected_v3.json PAPER_DIR
+```
 
 ## Revised analysis (v2)
 
