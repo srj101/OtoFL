@@ -1,0 +1,10 @@
+v5/kpj/S1/local/lr0.03_E3_s100|--mode fl --model fenet5 --clients 2 --extra --method local --lr 0.03 --local_epochs 3 --kpj_all --kpj_ref --seed 100
+v5/kpj/S1/local/lr0.03_E3_s101|--mode fl --model fenet5 --clients 2 --extra --method local --lr 0.03 --local_epochs 3 --kpj_all --kpj_ref --seed 101
+v5/kpj/S1/local/lr0.03_E3_s102|--mode fl --model fenet5 --clients 2 --extra --method local --lr 0.03 --local_epochs 3 --kpj_all --kpj_ref --seed 102
+v5/kpj/S1/local/lr0.03_E3_s103|--mode fl --model fenet5 --clients 2 --extra --method local --lr 0.03 --local_epochs 3 --kpj_all --kpj_ref --seed 103
+v5/kpj/S1/local/lr0.03_E3_s104|--mode fl --model fenet5 --clients 2 --extra --method local --lr 0.03 --local_epochs 3 --kpj_all --kpj_ref --seed 104
+v5/dpc10/fedavg/eps8_lr0.8_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --dp_eps 8 --dp_clip 10 --lr 0.8 --seed 100
+v5/dpc10/fedavg/eps8_lr0.8_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --dp_eps 8 --dp_clip 10 --lr 0.8 --seed 101
+v5/dpc10/fedavg/eps8_lr0.8_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --dp_eps 8 --dp_clip 10 --lr 0.8 --seed 102
+v5/dpc10/fedavg/eps8_lr0.8_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --dp_eps 8 --dp_clip 10 --lr 0.8 --seed 103
+v5/dpc10/fedavg/eps8_lr0.8_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method fedavg --dp_eps 8 --dp_clip 10 --lr 0.8 --seed 104

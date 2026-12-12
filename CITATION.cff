@@ -9,8 +9,8 @@ authors:
     given-names: Nusrat
     orcid: "https://orcid.org/0009-0000-1138-0027"
 license: MIT
-version: 4.0.0
-date-released: 2026-12-10
+version: 5.0.0
+date-released: 2026-12-12
 doi: 10.5281/zenodo.24165177
 repository-code: "https://github.com/srj101/OtoFL"
 preferred-citation:

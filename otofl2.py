@@ -159,6 +159,7 @@ def partition(tr, te, y, site, n_clients, alpha, seed, n_cls):
 class Counter:
     def __init__(self):
         self.steps = 0; self.exposures = 0
+        self.clip = None  # DP-SGD per-example gradient statistics (filled by dp_epochs)
 
 
 def run_epochs(model, X, y, ids, epochs, lr, bs, gen, cnt, prox=None, scaffold=None, mom=0.9, wd=5e-4,
@@ -223,6 +224,7 @@ def dp_epochs(model, X, y, ids, steps, lr, q, clip, sigma, gen, cnt):
             g = psg(params, buffers, to_input(X[bb], True, gen), yt[bb].to(DEV))
             norms = torch.sqrt(sum((gi.reshape(len(bb), -1) ** 2).sum(1) for gi in g.values()))
             scale = (clip / (norms + 1e-6)).clamp(max=1.0)
+            _clip_stats(cnt, norms, yt[bb].numpy(), clip)
             for k in acc:
                 acc[k] += (g[k] * scale.view(-1, *[1] * (g[k].dim() - 1))).sum(0)
         new = {}
@@ -236,6 +238,25 @@ def dp_epochs(model, X, y, ids, steps, lr, q, clip, sigma, gen, cnt):
         for k, p in model.named_parameters():
             if k in params:
                 p.copy_(params[k])
+
+
+CLIP_REF = (0.1, 1.0, 10.0)
+
+
+def _clip_stats(cnt, norms, yb, clip):
+    """Cumulative per-class counts of examples, their gradient norms and how many exceed the clipping
+    norm in use and the reference norms 0.1, 1 and 10."""
+    n_cls = int(max(int(yb.max()) + 1, 5))
+    if cnt.clip is None:
+        cnt.clip = dict(clip=float(clip), ref=list(CLIP_REF), n=[0] * n_cls, norm_sum=[0.0] * n_cls,
+                        clipped=[0] * n_cls, over_ref=[[0] * n_cls for _ in CLIP_REF])
+    c = cnt.clip; nv = norms.detach().float().cpu().numpy()
+    for cls in np.unique(yb):
+        m = yb == cls; i = int(cls)
+        c["n"][i] += int(m.sum()); c["norm_sum"][i] += float(nv[m].sum())
+        c["clipped"][i] += int((nv[m] > clip).sum())
+        for j, r in enumerate(CLIP_REF):
+            c["over_ref"][j][i] += int((nv[m] > r).sum())
 
 
 def dp_calibrate(eps, delta, q, steps):
@@ -287,6 +308,17 @@ def adabn(model, X, ids, bs=64):
             model(to_input(X[b], False))
     model.eval()
     return model
+
+
+class keep_rng:
+    """Extra analyses run inside this block leave the global torch RNG (dropout) as they found it, so the
+    main training trajectory is the same with or without them."""
+    def __enter__(self):
+        self.cpu = torch.get_rng_state(); self.cuda = torch.cuda.get_rng_state_all() if torch.cuda.is_available() else None
+    def __exit__(self, *a):
+        torch.set_rng_state(self.cpu)
+        if self.cuda is not None:
+            torch.cuda.set_rng_state_all(self.cuda)
 
 
 def kpj_split(y, grp, ids, seed):
@@ -388,14 +420,32 @@ def run(args):
     param_names = {k for k, _ in gmodel.named_parameters()}
 
     ft_cache = {}
+    FT = M in ("fedavg_ft", "central_ft")
+    ft_grid = [(int(a), float(b), c) for a, b, c in (v.split(":") for v in args.ft_grid.split(",") if v)]
+    is_head_p = [n in hk for n in names]
+
+    def ft_units():
+        """(train, val, test, base model) per fine-tuning unit: a client (fedavg_ft) or a site of the pooled data (central_ft)."""
+        if M == "central_ft":
+            return [(ctr[0][site[ctr[0]] == s], cval[0][site[cval[0]] == s], cte[0][site[cte[0]] == s], gmodel)
+                    for s in range(nsite)]
+        return [(ctr[k], cval[k], cte[k], None) for k in range(K)]
+
+    def finetune(k, E, lr, mode, tag):
+        """Copy of unit k's starting model fine-tuned on the unit's own training images (own generator; not counted as training)."""
+        tr_k, _, _, base = ft_units()[k]
+        m = copy.deepcopy(base) if base is not None else with_state(gmodel, client_local[k])
+        g2 = torch.Generator(device=DEV).manual_seed(args.seed * 1000 + tag)
+        tm = [h and t for h, t in zip(is_head_p, trainable)] if mode == "head" else None
+        pk = np.bincount(y[tr_k], minlength=n_cls)
+        ls = torch.tensor(np.where(pk > 0, 1.0, args.rs_alpha), dtype=torch.float32, device=DEV) if mode == "rs" else None
+        run_epochs(m, X, y, tr_k, E, lr, args.bs, g2, Counter(), train_mask=tm, logit_scale=ls)
+        return m
 
     def client_model(k):
-        if M == "fedavg_ft":  # FedAvg model fine-tuned on client k's own training images (own generator, not counted as training)
+        if FT:  # main fine-tuned model of unit k (FedAvg client k, or site k of the pooled model)
             if k not in ft_cache:
-                m = with_state(gmodel, client_local[k])
-                g2 = torch.Generator(device=DEV).manual_seed(args.seed * 1000 + 17 * k + len(ckpts))
-                run_epochs(m, X, y, ctr[k], args.ft_epochs, args.ft_lr, args.bs, g2, Counter())
-                ft_cache[k] = m
+                ft_cache[k] = finetune(k, args.ft_epochs, args.ft_lr, "full", 17 * k + len(ckpts))
             return ft_cache[k]
         if M == "ditto":
             return personal[k]
@@ -409,12 +459,31 @@ def run(args):
         ft_cache.clear()
         rec = dict(round=r + 1, exposures=cnt.exposures, steps=cnt.steps)
         pv, lv, sv, pt, ids_t = [], [], [], [], []
-        for k in range(K):
+        units = ft_units() if FT else [(None, cval[k], cte[k], None) for k in range(K)]
+        for k, (_, v_k, t_k, _) in enumerate(units):
             m = client_model(k)
-            if len(cval[k]):
-                pv.append(predict(m, X, cval[k])); lv.append(cval[k])
-            if len(cte[k]):
-                pt.append(predict(m, X, cte[k])); ids_t.append(cte[k])
+            if len(v_k):
+                pv.append(predict(m, X, v_k)); lv.append(v_k)
+            if len(t_k):
+                pt.append(predict(m, X, t_k)); ids_t.append(t_k)
+        if FT and ft_grid:  # extra fine-tuning variants, same image order as the main predictions
+          with keep_rng():
+            rec["ft_var"] = {}
+            for vi, (E, lr_f, mode) in enumerate(ft_grid):
+                d = dict(val_probs=[], test_probs=[])
+                for k, (_, v_k, t_k, _) in enumerate(units):
+                    m = finetune(k, E, lr_f, mode, 100003 + 997 * vi + 17 * k + len(ckpts))
+                    if len(v_k):
+                        d["val_probs"] += r4(predict(m, X, v_k))
+                    if len(t_k):
+                        d["test_probs"] += r4(predict(m, X, t_k))
+                    if args.cross_site and M == "fedavg_ft":
+                        o = te[site[te] != csite[k]]
+                        d[f"cross_site{k}"] = r4(predict(m, X, o))
+                    del m
+                rec["ft_var"][f"{E}:{lr_f}:{mode}"] = d
+        if cnt.clip is not None:
+            rec["clip_stats"] = copy.deepcopy(cnt.clip)
         rec["val_ids"] = np.concatenate(lv).tolist() if lv else []
         rec["val_probs"] = r4(np.concatenate(pv)) if pv else []
         rec["test_ids"] = np.concatenate(ids_t).tolist()
@@ -437,7 +506,7 @@ def run(args):
         t_site = sites.index("turkey") if "turkey" in sites else None
         U = np.where(untouched)[0]
         if len(U) and t_site is not None:
-            k_t = 0 if args.mode == "central" else csite.index(t_site)
+            k_t = (t_site if M == "central_ft" else 0) if args.mode == "central" else csite.index(t_site)
             out["untouched_ids"] = U.tolist()
             out["untouched"] = r4(predict(client_model(k_t), X, U))
             if args.cross_site and args.mode != "central":
@@ -453,9 +522,10 @@ def run(args):
             kid = np.where((src == "kpj") & np.isin(y, [0, 2, 3]))[0]
             ka, kt = kpj_split(y, grp, kid, args.seed)
             out["kpj_test_ids"] = kt.tolist()
-            ms = [client_model(k) for k in range(K)]
+            ms = [gmodel] if M == "central_ft" else [client_model(k) for k in range(K)]
             for k, m in enumerate(ms):
                 out[f"kpj_site{k}"] = r4(predict(m, X, kt))
+            out["kpj_adapt_n"] = np.bincount(y[ka], minlength=n_cls).tolist()
             base = ms[0] if K == 1 else with_state(gmodel, average_states([m.state_dict() for m in ms]))
             if M == "local":  # averaging independent models is meaningless: adapt the Turkish-site model
                 base = copy.deepcopy(ms[csite.index(t_site)] if t_site is not None else ms[0])
@@ -465,6 +535,24 @@ def run(args):
             c2 = Counter()
             run_epochs(ft, X, y, ka, 5, 0.005, args.bs, gen, c2)
             out["kpj_ft"] = r4(predict(ft, X, kt))
+            g3 = torch.Generator(device=DEV).manual_seed(args.seed * 1000 + 777 + len(ckpts))  # extras never touch `gen`
+            rng_box = keep_rng(); rng_box.__enter__()
+            if args.kpj_all and M == "local":  # every site's local model, same AdaBN + fine-tuning recipe
+                for k, m in enumerate(ms):
+                    b_k = adabn(copy.deepcopy(m), X, ka)
+                    out[f"kpj_adabn_site{k}"] = r4(predict(b_k, X, kt))
+                    run_epochs(b_k, X, y, ka, 5, 0.005, args.bs, g3, Counter())
+                    out[f"kpj_ft_site{k}"] = r4(predict(b_k, X, kt))
+            if args.kpj_ref and len(ckpts) == len(t_ck) - 1:  # KPJ-only references (final checkpoint only)
+                out["kpj_ref"] = {}
+                for nm in ("fenet5", "mobilenet_v3_large"):
+                    for E in (5, 30):
+                        torch.manual_seed(args.seed + 4242)
+                        ref = build(nm, n_cls).to(DEV)
+                        run_epochs(ref, X, y, ka, E, 0.005, args.bs, g3, Counter())
+                        out["kpj_ref"][f"{nm}_E{E}"] = r4(predict(ref, X, kt))
+                        del ref
+            rng_box.__exit__()
         return out
 
     t_ck = set(range(args.ckpt_every - 1, args.rounds, args.ckpt_every)) | {args.rounds - 1}
@@ -523,7 +611,7 @@ def run(args):
                 if kk in param_names:
                     d = gstate[kk] - new[kk]
                     vel[kk] = args.server_mom * vel.get(kk, torch.zeros_like(d)) + d
-                    new[kk] = gstate[kk] - vel[kk]
+                    new[kk] = gstate[kk] - args.server_lr * vel[kk]
         for kk in local_keys:
             new[kk] = gstate[kk]
         gmodel.load_state_dict(new); gstate = new
@@ -567,7 +655,10 @@ def main():
     ap.add_argument("--val_frac", type=float, default=0.2); ap.add_argument("--ckpt_every", type=int, default=10)
     ap.add_argument("--extra", action="store_true"); ap.add_argument("--cross_site", action="store_true")
     ap.add_argument("--ft_epochs", type=int, default=1); ap.add_argument("--ft_lr", type=float, default=0.001)
-    ap.add_argument("--server_mom", type=float, default=0.9)
+    ap.add_argument("--server_mom", type=float, default=0.9); ap.add_argument("--server_lr", type=float, default=1.0)
+    ap.add_argument("--ft_grid", default="", help="extra fine-tuning variants E:lr:mode[,...], mode full|head|rs")
+    ap.add_argument("--kpj_all", action="store_true", help="also adapt every local model (not only the Turkish one) to KPJ")
+    ap.add_argument("--kpj_ref", action="store_true", help="KPJ-only references: Fenet5 from scratch and ImageNet MobileNetV3-L")
     args = ap.parse_args()
     OPT.gray, OPT.mask = args.gray, args.mask
     t0 = time.time()

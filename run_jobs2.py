@@ -20,12 +20,13 @@ q = queue.Queue()
 for j in jobs:
     q.put(j)
 durations, status, procs = [], {}, set()
+INIT_EST = float(sys.argv[6]) if len(sys.argv) > 6 else 1800.0  # assumed job length (s) until the first job finishes
 lock = threading.Lock()
 
 
 def expected():
     with lock:
-        return (sorted(durations)[int(0.9 * (len(durations) - 1))] if durations else 1800) * 1.15
+        return (sorted(durations)[int(0.9 * (len(durations) - 1))] if durations else INIT_EST) * 1.15
 
 
 def worker(g):

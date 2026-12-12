@@ -8,6 +8,27 @@ Code for the paper
 
 OtoFL uses four public otoscopy collections from three hospitals in Chile, Turkey and Malaysia: two development sites (Chile, 880 images; Turkey, 262), an untouched Turkish cohort of 494 images and an unseen hospital (KPJ, 594 images). Near-duplicate video frames are grouped before any split. The benchmark compares federated strategies (FedAvg, FedProx, SCAFFOLD, FedLA, FedBN, AP-FedBN, SiloBN, FedPer, FedRep, Ditto, FedRS, FedAvg with group normalisation or AdaBN, FedAvgM, FedAvg with local fine-tuning) with local and centralised training, and adds example-level differential privacy (DP-SGD). Every number, table and figure in the paper is produced by the scripts in this repository.
 
+## Round-four references and re-analysis (v5)
+
+After a fourth internal review we added 200 fold-0 runs, chosen with the same validation-only rule: a wider fine-tuning grid for FedAvg (19 settings) and centralised training fine-tuned at each site; FedAvgM with server momentum 0.5 or 0.9 and server learning rate 0.3 or 1; clipping-only privacy arms with learning rates up to 12.8; DP-SGD at ε = 8 with clipping norm 10; reruns that log, per class, the share of per-example gradients clipped; and KPJ-only and fine-tuned references at the unseen hospital. The re-analysis adds clean folds 1–4 (each repeat's fold-0 validation images removed), per-repeat paired tests, validated operating points with Wilson intervals, KPJ chance levels and the relabelling cross-tabulation.
+
+| File | Purpose |
+|---|---|
+| `experiments/mk_jobs_s5.py` | Writes the stage-5 job lists (`experiments/jobs_s5*_*.txt`). |
+| `select_v5.py` | Validation-only selection for the stage-5 grids, including fine-tuning variants. |
+| `analyze_v5.py` | Clean-fold and per-repeat tests, operating points, KPJ analyses, clipping statistics and the stage-5 comparisons. |
+| `tables_v5.py` | Writes the `tables/v5_*_rows.tex` files and updates the stage-4 reference and clipping tables. |
+| `artifacts/selected_v5.json`, `artifacts/ana_v5.json` | Selections and analysis output used in the paper. |
+
+All 200 stage-5 runs finished; their predictions are in `predictions/v5_stage5.tar.xz`. To rebuild (after the v4 steps below):
+
+```bash
+mkdir -p w5; tar -xJf predictions/v5_stage5.tar.xz -C w5
+python select_v5.py w3/res w4/res w5/res selected_v5.json
+python analyze_v5.py w1/res w3/res w4/res w5/res artifacts/selected_v2.json artifacts/selected_v3.json selected_v5.json artifacts/cache_index_v3.json ana5
+python tables_v5.py ana5/ana_v5.json PAPER_DIR
+```
+
 ## Review-stage references and corrected analysis (v4)
 
 After a further internal review we added 225 runs, each chosen with the same validation-only rule: centralised training on folds 1–4 of every repeat (the bound on what pooling can add over 25 splits); FedAvg followed by one epoch of local fine-tuning (`--method fedavg_ft`); FedAvg with server momentum (`--method fedavgm`); FedAvg with five local epochs for 80 rounds; local and centralised training of the group-normalisation backbone; and DP clipping arms at clipping norms 0.1, 1 and 10 and without clipping, with learning rates up to 0.8. The corrected repeated cross-validation t-test now uses the observed test-to-training ratio (0.31) and is also applied to fold-0 comparisons over five seeds.

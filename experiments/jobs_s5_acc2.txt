@@ -1,0 +1,40 @@
+v5/clipstats/local/C0.1_lr0.8_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 0.1 --lr 0.8 --seed 100
+v5/clipstats/local/C0.1_lr0.8_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 0.1 --lr 0.8 --seed 101
+v5/clipstats/local/C0.1_lr0.8_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 0.1 --lr 0.8 --seed 102
+v5/clipstats/local/C0.1_lr0.8_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 0.1 --lr 0.8 --seed 103
+v5/clipstats/local/C0.1_lr0.8_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 0.1 --lr 0.8 --seed 104
+v5/clipstats/local/C1_lr0.8_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 1 --lr 0.8 --seed 100
+v5/clipstats/local/C1_lr0.8_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 1 --lr 0.8 --seed 101
+v5/clipstats/local/C1_lr0.8_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 1 --lr 0.8 --seed 102
+v5/clipstats/local/C1_lr0.8_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 1 --lr 0.8 --seed 103
+v5/clipstats/local/C1_lr0.8_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 1 --lr 0.8 --seed 104
+v5/clipstats/local/C10_lr0.8_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 10 --lr 0.8 --seed 100
+v5/clipstats/local/C10_lr0.8_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 10 --lr 0.8 --seed 101
+v5/clipstats/local/C10_lr0.8_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 10 --lr 0.8 --seed 102
+v5/clipstats/local/C10_lr0.8_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 10 --lr 0.8 --seed 103
+v5/clipstats/local/C10_lr0.8_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 10 --lr 0.8 --seed 104
+v5/clipstats/local/noclip_lr0.2_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 1000000.0 --lr 0.2 --seed 100
+v5/clipstats/local/noclip_lr0.2_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 1000000.0 --lr 0.2 --seed 101
+v5/clipstats/local/noclip_lr0.2_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 1000000.0 --lr 0.2 --seed 102
+v5/clipstats/local/noclip_lr0.2_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 1000000.0 --lr 0.2 --seed 103
+v5/clipstats/local/noclip_lr0.2_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method local --dp_clip 1000000.0 --lr 0.2 --seed 104
+v5/clipstats/local/eps8_lr0.2_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --dp_eps 8 --lr 0.2 --seed 100
+v5/clipstats/local/eps8_lr0.2_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --dp_eps 8 --lr 0.2 --seed 101
+v5/clipstats/local/eps8_lr0.2_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --dp_eps 8 --lr 0.2 --seed 102
+v5/clipstats/local/eps8_lr0.2_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --dp_eps 8 --lr 0.2 --seed 103
+v5/clipstats/local/eps8_lr0.2_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --method local --dp_eps 8 --lr 0.2 --seed 104
+v5/clipstats/fedavg/C0.1_lr0.8_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method fedavg --dp_clip 0.1 --lr 0.8 --seed 100
+v5/clipstats/fedavg/C0.1_lr0.8_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method fedavg --dp_clip 0.1 --lr 0.8 --seed 101
+v5/clipstats/fedavg/C0.1_lr0.8_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method fedavg --dp_clip 0.1 --lr 0.8 --seed 102
+v5/clipstats/fedavg/C0.1_lr0.8_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method fedavg --dp_clip 0.1 --lr 0.8 --seed 103
+v5/clipstats/fedavg/C0.1_lr0.8_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method fedavg --dp_clip 0.1 --lr 0.8 --seed 104
+v5/clipstats/fedavg/C1_lr0.8_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method fedavg --dp_clip 1 --lr 0.8 --seed 100
+v5/clipstats/fedavg/C1_lr0.8_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method fedavg --dp_clip 1 --lr 0.8 --seed 101
+v5/clipstats/fedavg/C1_lr0.8_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method fedavg --dp_clip 1 --lr 0.8 --seed 102
+v5/clipstats/fedavg/C1_lr0.8_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method fedavg --dp_clip 1 --lr 0.8 --seed 103
+v5/clipstats/fedavg/C1_lr0.8_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method fedavg --dp_clip 1 --lr 0.8 --seed 104
+v5/clipstats/fedavg/C10_lr0.2_s100|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method fedavg --dp_clip 10 --lr 0.2 --seed 100
+v5/clipstats/fedavg/C10_lr0.2_s101|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method fedavg --dp_clip 10 --lr 0.2 --seed 101
+v5/clipstats/fedavg/C10_lr0.2_s102|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method fedavg --dp_clip 10 --lr 0.2 --seed 102
+v5/clipstats/fedavg/C10_lr0.2_s103|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method fedavg --dp_clip 10 --lr 0.2 --seed 103
+v5/clipstats/fedavg/C10_lr0.2_s104|--mode fl --model mnv3_frozen --clients 2 --rounds 40 --local_epochs 1 --bs 128 --dp_clip_only --method fedavg --dp_clip 10 --lr 0.2 --seed 104

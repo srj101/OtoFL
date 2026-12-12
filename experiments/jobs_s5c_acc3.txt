@@ -1,0 +1,15 @@
+v5/fedavgm/S1/lr0.03_E3_m0.9_s100|--mode fl --model fenet5 --clients 2 --extra --method fedavgm --local_epochs 3 --lr 0.03 --server_mom 0.9 --seed 100
+v5/fedavgm/S1/lr0.03_E3_m0.9_s101|--mode fl --model fenet5 --clients 2 --extra --method fedavgm --local_epochs 3 --lr 0.03 --server_mom 0.9 --seed 101
+v5/fedavgm/S1/lr0.03_E3_m0.9_s102|--mode fl --model fenet5 --clients 2 --extra --method fedavgm --local_epochs 3 --lr 0.03 --server_mom 0.9 --seed 102
+v5/fedavgm/S1/lr0.03_E3_m0.9_s103|--mode fl --model fenet5 --clients 2 --extra --method fedavgm --local_epochs 3 --lr 0.03 --server_mom 0.9 --seed 103
+v5/fedavgm/S1/lr0.03_E3_m0.9_s104|--mode fl --model fenet5 --clients 2 --extra --method fedavgm --local_epochs 3 --lr 0.03 --server_mom 0.9 --seed 104
+v5/fedavgm/S1/lr0.01_E3_m0.5_s100|--mode fl --model fenet5 --clients 2 --extra --method fedavgm --local_epochs 3 --lr 0.01 --server_mom 0.5 --seed 100
+v5/fedavgm/S1/lr0.01_E3_m0.5_s101|--mode fl --model fenet5 --clients 2 --extra --method fedavgm --local_epochs 3 --lr 0.01 --server_mom 0.5 --seed 101
+v5/fedavgm/S1/lr0.01_E3_m0.5_s102|--mode fl --model fenet5 --clients 2 --extra --method fedavgm --local_epochs 3 --lr 0.01 --server_mom 0.5 --seed 102
+v5/fedavgm/S1/lr0.01_E3_m0.5_s103|--mode fl --model fenet5 --clients 2 --extra --method fedavgm --local_epochs 3 --lr 0.01 --server_mom 0.5 --seed 103
+v5/fedavgm/S1/lr0.01_E3_m0.5_s104|--mode fl --model fenet5 --clients 2 --extra --method fedavgm --local_epochs 3 --lr 0.01 --server_mom 0.5 --seed 104
+v5/fedavgm/S1/lr0.01_E3_m0.9_slr0.3_s100|--mode fl --model fenet5 --clients 2 --extra --method fedavgm --local_epochs 3 --lr 0.01 --server_mom 0.9 --server_lr 0.3 --seed 100
+v5/fedavgm/S1/lr0.01_E3_m0.9_slr0.3_s101|--mode fl --model fenet5 --clients 2 --extra --method fedavgm --local_epochs 3 --lr 0.01 --server_mom 0.9 --server_lr 0.3 --seed 101
+v5/fedavgm/S1/lr0.01_E3_m0.9_slr0.3_s102|--mode fl --model fenet5 --clients 2 --extra --method fedavgm --local_epochs 3 --lr 0.01 --server_mom 0.9 --server_lr 0.3 --seed 102
+v5/fedavgm/S1/lr0.01_E3_m0.9_slr0.3_s103|--mode fl --model fenet5 --clients 2 --extra --method fedavgm --local_epochs 3 --lr 0.01 --server_mom 0.9 --server_lr 0.3 --seed 103
+v5/fedavgm/S1/lr0.01_E3_m0.9_slr0.3_s104|--mode fl --model fenet5 --clients 2 --extra --method fedavgm --local_epochs 3 --lr 0.01 --server_mom 0.9 --server_lr 0.3 --seed 104
