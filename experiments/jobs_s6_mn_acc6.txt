@@ -1,0 +1,57 @@
+v6/mnv3cv/S1/local/s100_f0|--mode fl --method local --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 100 --fold 0
+v6/mnv3cv/central/s100_f0|--mode central --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 100 --fold 0
+v6/mnv3cv/S3/fedper/s100_f0|--mode fl --method fedper --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 100 --fold 0
+v6/mnv3cv/S1/fedper/s101_f0|--mode fl --method fedper --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 101 --fold 0
+v6/mnv3cv/S3/fedbn/s101_f0|--mode fl --method fedbn --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 101 --fold 0
+v6/mnv3cv/S1/fedbn/s102_f0|--mode fl --method fedbn --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 102 --fold 0
+v6/mnv3cv/S3/fedavg/s102_f0|--mode fl --method fedavg --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 102 --fold 0
+v6/mnv3cv/S1/fedavg/s103_f0|--mode fl --method fedavg --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 103 --fold 0
+v6/mnv3cv/S3/local/s103_f0|--mode fl --method local --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 103 --fold 0
+v6/mnv3cv/S1/local/s104_f0|--mode fl --method local --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 104 --fold 0
+v6/mnv3cv/central/s104_f0|--mode central --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 104 --fold 0
+v6/mnv3cv/S3/fedper/s104_f0|--mode fl --method fedper --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 104 --fold 0
+v6/mnv3cv/S1/fedper/s100_f1|--mode fl --method fedper --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 100 --fold 1
+v6/mnv3cv/S3/fedbn/s100_f1|--mode fl --method fedbn --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 100 --fold 1
+v6/mnv3cv/S1/fedbn/s101_f1|--mode fl --method fedbn --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 101 --fold 1
+v6/mnv3cv/S3/fedavg/s101_f1|--mode fl --method fedavg --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 101 --fold 1
+v6/mnv3cv/S1/fedavg/s102_f1|--mode fl --method fedavg --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 102 --fold 1
+v6/mnv3cv/S3/local/s102_f1|--mode fl --method local --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 102 --fold 1
+v6/mnv3cv/S1/local/s103_f1|--mode fl --method local --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 103 --fold 1
+v6/mnv3cv/central/s103_f1|--mode central --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 103 --fold 1
+v6/mnv3cv/S3/fedper/s103_f1|--mode fl --method fedper --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 103 --fold 1
+v6/mnv3cv/S1/fedper/s104_f1|--mode fl --method fedper --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 104 --fold 1
+v6/mnv3cv/S3/fedbn/s104_f1|--mode fl --method fedbn --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 104 --fold 1
+v6/mnv3cv/S1/fedbn/s100_f2|--mode fl --method fedbn --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 100 --fold 2
+v6/mnv3cv/S3/fedavg/s100_f2|--mode fl --method fedavg --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 100 --fold 2
+v6/mnv3cv/S1/fedavg/s101_f2|--mode fl --method fedavg --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 101 --fold 2
+v6/mnv3cv/S3/local/s101_f2|--mode fl --method local --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 101 --fold 2
+v6/mnv3cv/S1/local/s102_f2|--mode fl --method local --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 102 --fold 2
+v6/mnv3cv/central/s102_f2|--mode central --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 102 --fold 2
+v6/mnv3cv/S3/fedper/s102_f2|--mode fl --method fedper --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 102 --fold 2
+v6/mnv3cv/S1/fedper/s103_f2|--mode fl --method fedper --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 103 --fold 2
+v6/mnv3cv/S3/fedbn/s103_f2|--mode fl --method fedbn --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 103 --fold 2
+v6/mnv3cv/S1/fedbn/s104_f2|--mode fl --method fedbn --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 104 --fold 2
+v6/mnv3cv/S3/fedavg/s104_f2|--mode fl --method fedavg --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 104 --fold 2
+v6/mnv3cv/S1/fedavg/s100_f3|--mode fl --method fedavg --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 100 --fold 3
+v6/mnv3cv/S3/local/s100_f3|--mode fl --method local --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 100 --fold 3
+v6/mnv3cv/S1/local/s101_f3|--mode fl --method local --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 101 --fold 3
+v6/mnv3cv/central/s101_f3|--mode central --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 101 --fold 3
+v6/mnv3cv/S3/fedper/s101_f3|--mode fl --method fedper --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 101 --fold 3
+v6/mnv3cv/S1/fedper/s102_f3|--mode fl --method fedper --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 102 --fold 3
+v6/mnv3cv/S3/fedbn/s102_f3|--mode fl --method fedbn --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 102 --fold 3
+v6/mnv3cv/S1/fedbn/s103_f3|--mode fl --method fedbn --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 103 --fold 3
+v6/mnv3cv/S3/fedavg/s103_f3|--mode fl --method fedavg --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 103 --fold 3
+v6/mnv3cv/S1/fedavg/s104_f3|--mode fl --method fedavg --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 104 --fold 3
+v6/mnv3cv/S3/local/s104_f3|--mode fl --method local --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 104 --fold 3
+v6/mnv3cv/S1/local/s100_f4|--mode fl --method local --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 100 --fold 4
+v6/mnv3cv/central/s100_f4|--mode central --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 100 --fold 4
+v6/mnv3cv/S3/fedper/s100_f4|--mode fl --method fedper --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 100 --fold 4
+v6/mnv3cv/S1/fedper/s101_f4|--mode fl --method fedper --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 101 --fold 4
+v6/mnv3cv/S3/fedbn/s101_f4|--mode fl --method fedbn --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 101 --fold 4
+v6/mnv3cv/S1/fedbn/s102_f4|--mode fl --method fedbn --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 102 --fold 4
+v6/mnv3cv/S3/fedavg/s102_f4|--mode fl --method fedavg --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 102 --fold 4
+v6/mnv3cv/S1/fedavg/s103_f4|--mode fl --method fedavg --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 103 --fold 4
+v6/mnv3cv/S3/local/s103_f4|--mode fl --method local --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 103 --fold 4
+v6/mnv3cv/S1/local/s104_f4|--mode fl --method local --clients 2 --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 104 --fold 4
+v6/mnv3cv/central/s104_f4|--mode central --extra --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 104 --fold 4
+v6/mnv3cv/S3/fedper/s104_f4|--mode fl --method fedper --clients 10 --alpha 0 --model mobilenet_v3_large --lr 0.01 --local_epochs 3 --seed 104 --fold 4

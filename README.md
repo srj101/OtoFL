@@ -8,6 +8,23 @@ Code for the paper
 
 OtoFL uses four public otoscopy collections from three hospitals in Chile, Turkey and Malaysia: two development sites (Chile, 880 images; Turkey, 262), an untouched Turkish cohort of 494 images and an unseen hospital (KPJ, 594 images). Near-duplicate video frames are grouped before any split. The benchmark compares federated strategies (FedAvg, FedProx, SCAFFOLD, FedLA, FedBN, AP-FedBN, SiloBN, FedPer, FedRep, Ditto, FedRS, FedAvg with group normalisation or AdaBN, FedAvgM, FedAvg with local fine-tuning) with local and centralised training, and adds example-level differential privacy (DP-SGD). Every number, table and figure in the paper is produced by the scripts in this repository.
 
+## Round-five runs and re-analysis (v6)
+
+After a fifth internal review we added 445 runs with the same validation-only rule: MobileNetV3-L over all 25 split-runs (S1 and S3: local, FedAvg, FedBN, FedPer; centralised) and the privacy analysis re-selected over learning rates up to 3.2. The re-analysis splits the S3 comparisons by source site, applies a test-time site label-prior correction, gives AOM predictive values over a range of prevalences and decision curves, adds the untouched-cohort earwax column, and recomputes the fold-0 exploratory table with the corrected repeated cross-validation test.
+
+| File | Purpose |
+|---|---|
+| `experiments/mk_jobs_s6.py` | Writes the stage-6 job lists (`experiments/jobs_s6*_*.txt`). |
+| `analyze_r5.py` | All round-five analyses; writes `tables/r5_*_rows.tex` and `figures/dca_aom_r5.pdf`. |
+| `artifacts/ana_r5.json` | Analysis output used in the paper. |
+
+All 445 stage-6 runs finished; their predictions are in `predictions/v6_stage6.tar.xz`. To rebuild, unpack every predictions archive so that `RESULTS/sN/merged/res` holds stage N, then:
+
+```bash
+mkdir -p RESULTS/s6/merged; tar -xJf predictions/v6_stage6.tar.xz -C RESULTS/s6/merged
+python analyze_r5.py RESULTS PAPER_DIR
+```
+
 ## Round-four references and re-analysis (v5)
 
 After a fourth internal review we added 200 fold-0 runs, chosen with the same validation-only rule: a wider fine-tuning grid for FedAvg (19 settings) and centralised training fine-tuned at each site; FedAvgM with server momentum 0.5 or 0.9 and server learning rate 0.3 or 1; clipping-only privacy arms with learning rates up to 12.8; DP-SGD at ε = 8 with clipping norm 10; reruns that log, per class, the share of per-example gradients clipped; and KPJ-only and fine-tuned references at the unseen hospital. The re-analysis adds clean folds 1–4 (each repeat's fold-0 validation images removed), per-repeat paired tests, validated operating points with Wilson intervals, KPJ chance levels and the relabelling cross-tabulation.
